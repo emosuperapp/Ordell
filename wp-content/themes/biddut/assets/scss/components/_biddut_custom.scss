@@ -1,0 +1,18 @@
+@use '../utils' as *;
+.tp_custom_animation{
+    animation: tptranslateY2 4s infinite alternate;
+}
+
+.tp-img-wrap {
+    .tp-faq-thumb {
+        position: relative;
+        top: 0;
+        right: 0;
+        width: inherit;
+        height: inherit;
+    }
+}
+
+.tp-team-social-wrap > span {
+	background-color: var(--tp-theme-1);
+}

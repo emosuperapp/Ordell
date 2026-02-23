@@ -1,0 +1,3702 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Biddut Core\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-15 08:39+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: tpcore"
+
+#: include/common-functions.php:1605 include/common-functions.php:2190
+#: include/common-functions.php:3240 include/traits-builder.php:24
+#: include/traits-builder.php:111 include/traits/tp-style-trait.php:1078
+msgid " link"
+msgstr ""
+
+#: include/common-functions.php:2230 include/traits-builder.php:64
+#: include/traits-builder.php:151
+msgid " Link link"
+msgstr ""
+
+#: include/common-functions.php:2251 include/traits-builder.php:85
+#: include/traits-builder.php:172
+msgid " Link Page"
+msgstr ""
+
+#: include/common-functions.php:139 include/common-functions.php:1589
+#: include/common-functions.php:2215 include/common-functions.php:3224
+#: include/traits-builder.php:49 include/traits-builder.php:136
+#: include/traits/tp-style-trait.php:1062
+msgid " Link Type"
+msgstr ""
+
+#: include/common-functions.php:1627 include/common-functions.php:3262
+#: include/traits/tp-style-trait.php:1100
+msgid " Page"
+msgstr ""
+
+#: include/common-functions.php:1576 include/common-functions.php:3211
+#: include/traits/tp-style-trait.php:1049
+msgid " Text"
+msgstr ""
+
+#. 1: Plugin name 2: Elementor
+#: biddut-core.php:200
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" to be installed and activated."
+msgstr ""
+
+#. 1: Plugin name 2: Elementor 3: Required Elementor version
+#. 1: Plugin name 2: PHP 3: Required PHP version
+#: biddut-core.php:223 biddut-core.php:247
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" version %3$s or greater."
+msgstr ""
+
+#: include/elementor/app-download.php:154
+#: include/elementor/app-download.php:164
+#: include/elementor/header-builder-style-1.php:295
+#: include/elementor/header-builder-style-1.php:421
+#: include/elementor/header-builder-style-1.php:551
+#: include/elementor/header-builder-style-2.php:315
+#: include/elementor/header-builder-style-2.php:466
+#: include/elementor/header-builder-style-2.php:596
+#: include/elementor/menu-demo.php:192 include/elementor/menu-demo.php:212
+#: include/elementor/mission-tab.php:205 include/elementor/slider.php:280
+#: include/elementor/slider.php:505 include/elementor/support.php:175
+#: include/elementor/team.php:242 include/elementor/team.php:315
+#: include/elementor/team.php:329 include/elementor/team.php:343
+msgid "#"
+msgstr ""
+
+#: include/common-functions.php:3108
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: include/common-functions.php:2789
+#, php-format
+msgid "%s - Columns for Carousel"
+msgstr ""
+
+#: include/common-functions.php:2419 include/common-functions.php:2591
+#: include/traits/tp-post-trait.php:52
+#, php-format
+msgid "%s - Layout"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:259
+#, php-format
+msgid "%s Meta"
+msgstr ""
+
+#: include/common-functions.php:2271 include/traits/tp-query-trait.php:17
+#, php-format
+msgid "%s Query"
+msgstr ""
+
+#: include/elementor/fact-box.php:169
+msgid "+"
+msgstr ""
+
+#: include/elementor/header-builder-style-2.php:336
+msgid "+99 (786) 8765"
+msgstr ""
+
+#: include/elementor/service-box.php:437
+msgid "+999 4545 94569"
+msgstr ""
+
+#: include/elementor/choose2.php:172
+msgid "+99934564234297"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:78
+#: include/traits/tp-animation-trait.php:90
+#: include/traits/tp-animation-trait.php:174
+#: include/traits/tp-animation-trait.php:186
+msgid "0.3s"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:432
+#: include/elementor/header-builder-style-2.php:477
+msgid "0123456789"
+msgstr ""
+
+#: include/common-functions.php:1915 include/common-functions.php:1935
+#: include/common-functions.php:1955 include/common-functions.php:1975
+#: include/common-functions.php:2017 include/common-functions.php:2042
+#: include/common-functions.php:2067 include/common-functions.php:2092
+#: include/common-functions.php:2117 include/common-functions.php:2142
+#: include/common-functions.php:2800 include/common-functions.php:2825
+#: include/common-functions.php:2850 include/common-functions.php:2875
+#: include/common-functions.php:2900 include/common-functions.php:2925
+#: include/traits/tp-column-trait.php:35 include/traits/tp-column-trait.php:53
+#: include/traits/tp-column-trait.php:71 include/traits/tp-column-trait.php:89
+#: include/traits/tp-column-trait.php:107
+msgid "1 Columns"
+msgstr ""
+
+#: include/elementor/testimonial2.php:194
+msgid "1 Star"
+msgstr ""
+
+#: include/common-functions.php:2026 include/common-functions.php:2027
+#: include/common-functions.php:2051 include/common-functions.php:2052
+#: include/common-functions.php:2076 include/common-functions.php:2077
+#: include/common-functions.php:2101 include/common-functions.php:2102
+#: include/common-functions.php:2126 include/common-functions.php:2127
+#: include/common-functions.php:2151 include/common-functions.php:2152
+#: include/common-functions.php:2809 include/common-functions.php:2810
+#: include/common-functions.php:2834 include/common-functions.php:2835
+#: include/common-functions.php:2859 include/common-functions.php:2860
+#: include/common-functions.php:2884 include/common-functions.php:2885
+#: include/common-functions.php:2909 include/common-functions.php:2910
+#: include/common-functions.php:2934 include/common-functions.php:2935
+msgid "10 Columns"
+msgstr ""
+
+#: include/common-functions.php:1921 include/common-functions.php:1941
+#: include/common-functions.php:1961 include/common-functions.php:1981
+#: include/common-functions.php:2028 include/common-functions.php:2053
+#: include/common-functions.php:2078 include/common-functions.php:2103
+#: include/common-functions.php:2128 include/common-functions.php:2153
+#: include/common-functions.php:2811 include/common-functions.php:2836
+#: include/common-functions.php:2861 include/common-functions.php:2886
+#: include/common-functions.php:2911 include/common-functions.php:2936
+msgid "12 Columns"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:263
+#: include/elementor/header-builder-style-2.php:283
+msgid "152"
+msgstr ""
+
+#: include/elementor/fact.php:247
+msgid "17"
+msgstr ""
+
+#: include/common-functions.php:1916 include/common-functions.php:1936
+#: include/common-functions.php:1956 include/common-functions.php:1976
+#: include/common-functions.php:2018 include/common-functions.php:2043
+#: include/common-functions.php:2068 include/common-functions.php:2093
+#: include/common-functions.php:2118 include/common-functions.php:2143
+#: include/common-functions.php:2801 include/common-functions.php:2826
+#: include/common-functions.php:2851 include/common-functions.php:2876
+#: include/common-functions.php:2901 include/common-functions.php:2926
+#: include/traits/tp-column-trait.php:36 include/traits/tp-column-trait.php:54
+#: include/traits/tp-column-trait.php:72 include/traits/tp-column-trait.php:90
+#: include/traits/tp-column-trait.php:108
+msgid "2 Columns"
+msgstr ""
+
+#: include/elementor/testimonial.php:192 include/elementor/testimonial2.php:195
+msgid "2 Star"
+msgstr ""
+
+#: include/widgets/tp-blog-post-sidebar.php:79
+#: include/widgets/tp-service-list.php:64
+msgid "3"
+msgstr ""
+
+#: include/common-functions.php:1917 include/common-functions.php:1937
+#: include/common-functions.php:1957 include/common-functions.php:1977
+#: include/common-functions.php:2019 include/common-functions.php:2044
+#: include/common-functions.php:2069 include/common-functions.php:2094
+#: include/common-functions.php:2119 include/common-functions.php:2144
+#: include/common-functions.php:2802 include/common-functions.php:2827
+#: include/common-functions.php:2852 include/common-functions.php:2877
+#: include/common-functions.php:2902 include/common-functions.php:2927
+#: include/traits/tp-column-trait.php:37 include/traits/tp-column-trait.php:55
+#: include/traits/tp-column-trait.php:73 include/traits/tp-column-trait.php:91
+#: include/traits/tp-column-trait.php:109
+msgid "3 Columns"
+msgstr ""
+
+#: include/elementor/testimonial.php:193 include/elementor/testimonial2.php:196
+msgid "3 Star"
+msgstr ""
+
+#: include/common-functions.php:1918 include/common-functions.php:1938
+#: include/common-functions.php:1958 include/common-functions.php:1978
+#: include/common-functions.php:2020 include/common-functions.php:2045
+#: include/common-functions.php:2070 include/common-functions.php:2095
+#: include/common-functions.php:2120 include/common-functions.php:2145
+#: include/common-functions.php:2803 include/common-functions.php:2828
+#: include/common-functions.php:2853 include/common-functions.php:2878
+#: include/common-functions.php:2903 include/common-functions.php:2928
+#: include/traits/tp-column-trait.php:38 include/traits/tp-column-trait.php:56
+#: include/traits/tp-column-trait.php:74 include/traits/tp-column-trait.php:92
+#: include/traits/tp-column-trait.php:110
+msgid "4 Columns"
+msgstr ""
+
+#: include/elementor/testimonial.php:194 include/elementor/testimonial2.php:197
+msgid "4 Star"
+msgstr ""
+
+#: include/common-functions.php:2021 include/common-functions.php:2046
+#: include/common-functions.php:2071 include/common-functions.php:2096
+#: include/common-functions.php:2121 include/common-functions.php:2146
+#: include/common-functions.php:2804 include/common-functions.php:2829
+#: include/common-functions.php:2854 include/common-functions.php:2879
+#: include/common-functions.php:2904 include/common-functions.php:2929
+msgid "5 Columns"
+msgstr ""
+
+#: include/common-functions.php:1919 include/common-functions.php:1939
+#: include/common-functions.php:1959 include/common-functions.php:1979
+msgid "5 Columns (For Carousel Item)"
+msgstr ""
+
+#: include/elementor/testimonial.php:195 include/elementor/testimonial2.php:198
+msgid "5 Star"
+msgstr ""
+
+#: include/elementor/contact-info.php:128
+#: include/elementor/team-details.php:111
+msgid "500px"
+msgstr ""
+
+#: include/common-functions.php:1920 include/common-functions.php:1940
+#: include/common-functions.php:1960 include/common-functions.php:1980
+#: include/common-functions.php:2022 include/common-functions.php:2047
+#: include/common-functions.php:2072 include/common-functions.php:2097
+#: include/common-functions.php:2122 include/common-functions.php:2147
+#: include/common-functions.php:2805 include/common-functions.php:2830
+#: include/common-functions.php:2855 include/common-functions.php:2880
+#: include/common-functions.php:2905 include/common-functions.php:2930
+#: include/traits/tp-column-trait.php:39 include/traits/tp-column-trait.php:57
+#: include/traits/tp-column-trait.php:75 include/traits/tp-column-trait.php:93
+#: include/traits/tp-column-trait.php:111
+msgid "6 Columns"
+msgstr ""
+
+#: include/elementor/fact.php:280
+msgid "600"
+msgstr ""
+
+#: include/common-functions.php:2023 include/common-functions.php:2048
+#: include/common-functions.php:2073 include/common-functions.php:2098
+#: include/common-functions.php:2123 include/common-functions.php:2148
+#: include/common-functions.php:2806 include/common-functions.php:2831
+#: include/common-functions.php:2856 include/common-functions.php:2881
+#: include/common-functions.php:2906 include/common-functions.php:2931
+msgid "7 Columns"
+msgstr ""
+
+#: include/elementor/fact.php:284
+msgid "700"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:285
+#: include/elementor/header-builder-style-1.php:411
+#: include/elementor/header-builder-style-2.php:305
+#: include/elementor/header-builder-style-2.php:456
+msgid "76 San Fransisco Street. New York"
+msgstr ""
+
+#: include/common-functions.php:2024 include/common-functions.php:2049
+#: include/common-functions.php:2074 include/common-functions.php:2099
+#: include/common-functions.php:2124 include/common-functions.php:2149
+#: include/common-functions.php:2807 include/common-functions.php:2832
+#: include/common-functions.php:2857 include/common-functions.php:2882
+#: include/common-functions.php:2907 include/common-functions.php:2932
+msgid "8 Columns"
+msgstr ""
+
+#: include/elementor/skill.php:159
+msgid "80"
+msgstr ""
+
+#: include/elementor/fact.php:288
+msgid "800"
+msgstr ""
+
+#: include/elementor/fact-box.php:159
+msgid "820"
+msgstr ""
+
+#: include/common-functions.php:2025 include/common-functions.php:2050
+#: include/common-functions.php:2075 include/common-functions.php:2100
+#: include/common-functions.php:2125 include/common-functions.php:2150
+#: include/common-functions.php:2808 include/common-functions.php:2833
+#: include/common-functions.php:2858 include/common-functions.php:2883
+#: include/common-functions.php:2908 include/common-functions.php:2933
+msgid "9 Columns"
+msgstr ""
+
+#: include/elementor/about-image.php:54
+msgid "About Image"
+msgstr ""
+
+#: include/elementor/about.php:404
+msgid "About Link link"
+msgstr ""
+
+#: include/elementor/about.php:387
+msgid "About Link Type"
+msgstr ""
+
+#: include/elementor/about.php:441 include/elementor/about.php:486
+msgid "About List"
+msgstr ""
+
+#: include/elementor/about.php:331
+msgid "About List Title"
+msgstr ""
+
+#: include/elementor/faq.php:189 include/elementor/faq2.php:174
+msgid "Accordion"
+msgstr ""
+
+#: include/elementor/faq.php:222 include/elementor/faq2.php:196
+msgid "Accordion Item"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:268 include/elementor/list.php:159
+msgid "Active"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:42
+#: include/traits/tp-animation-trait.php:138
+#: include/traits/tp-animation-trait.php:234
+msgid "Active Animation"
+msgstr ""
+
+#: include/elementor/pricing.php:141
+msgid "Active Price"
+msgstr ""
+
+#: include/elementor/about.php:357
+msgid "Add About link"
+msgstr ""
+
+#: include/elementor/slider.php:320
+msgid "Add Button link"
+msgstr ""
+
+#: include/elementor/list.php:179
+msgid "Add link"
+msgstr ""
+
+#: include/custom-post-portfolio.php:39 include/custom-post-services.php:39
+msgid "Add New"
+msgstr ""
+
+#: include/custom-post-footer.php:43 include/custom-post-header.php:25
+#, php-format
+msgid "Add New %s"
+msgstr ""
+
+#: include/custom-post-portfolio.php:38
+msgid "Add New Portfolio"
+msgstr ""
+
+#: include/custom-post-portfolio.php:93
+msgid "Add New Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:38
+msgid "Add New Service"
+msgstr ""
+
+#: include/custom-post-services.php:93
+msgid "Add New Service Category"
+msgstr ""
+
+#: include/custom-post-footer.php:42 include/custom-post-header.php:24
+msgid "Add New Template"
+msgstr ""
+
+#: include/custom-post-portfolio.php:98 include/custom-post-services.php:98
+msgid "Add or remove items"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:194
+msgid "Add Portfolio link"
+msgstr ""
+
+#: include/elementor/service-box.php:281 include/elementor/services.php:333
+msgid "Add Services link"
+msgstr ""
+
+#: include/elementor/team.php:435
+msgid "Add your dribbble link"
+msgstr ""
+
+#: include/elementor/team.php:289
+msgid "Add your email link"
+msgstr ""
+
+#: include/elementor/team.php:316
+msgid "Add your facebook link"
+msgstr ""
+
+#: include/elementor/team.php:396
+msgid "Add your flickr link"
+msgstr ""
+
+#: include/elementor/team.php:461
+msgid "Add your github link"
+msgstr ""
+
+#: include/elementor/team.php:383
+msgid "Add your Google Plus link"
+msgstr ""
+
+#: include/elementor/team.php:422
+msgid "Add your hehance link"
+msgstr ""
+
+#: include/elementor/team.php:344
+msgid "Add your instagram link"
+msgstr ""
+
+#: include/elementor/team.php:357
+msgid "Add your linkedin link"
+msgstr ""
+
+#: include/elementor/team.php:302
+msgid "Add your phone link"
+msgstr ""
+
+#: include/elementor/team.php:448
+msgid "Add your pinterest link"
+msgstr ""
+
+#: include/elementor/team-details.php:378 include/elementor/team.php:276
+msgid "Add your profile link"
+msgstr ""
+
+#: include/elementor/team.php:330
+msgid "Add your twitter link"
+msgstr ""
+
+#: include/elementor/team.php:409
+msgid "Add your vimeo link"
+msgstr ""
+
+#: include/elementor/team.php:370
+msgid "Add your youtube link"
+msgstr ""
+
+#: include/elementor/blog-post-new.php:238 include/elementor/blog-post.php:161
+#: include/elementor/product-elementor.php:238
+msgid "Additional Features"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:283
+#: include/elementor/header-builder-style-1.php:409
+#: include/elementor/header-builder-style-2.php:303
+#: include/elementor/header-builder-style-2.php:454
+msgid "Address"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:293
+#: include/elementor/header-builder-style-1.php:419
+#: include/elementor/header-builder-style-2.php:313
+#: include/elementor/header-builder-style-2.php:464
+msgid "Address URL"
+msgstr ""
+
+#: include/elementor/list.php:250
+msgid "Adipiscing elit"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:45
+msgid "Advanced Tab"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:136
+msgid "Advanced Tabs"
+msgstr ""
+
+#: include/elementor/fact.php:255
+msgid "After Content"
+msgstr ""
+
+#: include/elementor/button.php:225 include/elementor/service-box.php:538
+#: include/elementor/team.php:560 include/traits/tp-style-trait.php:863
+msgid "Alignment"
+msgstr ""
+
+#: include/custom-post-portfolio.php:37 include/custom-post-services.php:37
+msgid "All Items"
+msgstr ""
+
+#: include/custom-post-portfolio.php:89
+msgid "All Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:89
+msgid "All Service Category"
+msgstr ""
+
+#: include/custom-post-footer.php:46 include/custom-post-header.php:28
+msgid "All Templates"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:88
+#: include/traits/tp-animation-trait.php:184
+msgid "Animation Delay"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:76
+#: include/traits/tp-animation-trait.php:172
+msgid "Animation Duration"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:55
+#: include/traits/tp-animation-trait.php:151
+#: include/traits/tp-animation-trait.php:247
+msgid "Animation Type"
+msgstr ""
+
+#: include/elementor/pricing.php:382
+msgid "Another Great Feature"
+msgstr ""
+
+#: include/elementor/app-download.php:49
+msgid "App Download"
+msgstr ""
+
+#: include/elementor/contact-info.php:129
+#: include/elementor/team-details.php:112
+msgid "Apple"
+msgstr ""
+
+#: include/elementor/app-download.php:152
+msgid "Apple Store URL"
+msgstr ""
+
+#: include/elementor/team-box.php:169
+msgid "Architect"
+msgstr ""
+
+#: include/common-functions.php:2497 include/common-functions.php:2705
+msgid "Arrow Icons?"
+msgstr ""
+
+#: include/common-functions.php:2340 include/traits/tp-query-trait.php:99
+msgid "Ascending"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:295
+msgid "Author"
+msgstr ""
+
+#: include/common-functions.php:2539 include/common-functions.php:2747
+msgid "Autoplay Speed"
+msgstr ""
+
+#: include/common-functions.php:2525 include/common-functions.php:2733
+msgid "Autoplay?"
+msgstr ""
+
+#: include/elementor/fact-box.php:180
+msgid "Awards Winning"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:548
+msgid "Background"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:228 include/traits/tp-style-trait.php:249
+#: include/traits/tp-style-trait.php:623 include/traits/tp-style-trait.php:687
+#: include/traits/tp-style-trait.php:1177
+#: include/traits/tp-style-trait.php:1233
+msgid "Background Color"
+msgstr ""
+
+#: controls/tpbggradient.php:150 controls/tpgradient.php:144
+msgctxt "Background Control"
+msgid "Angle"
+msgstr ""
+
+#: controls/tpbggradient.php:182 controls/tpgradient.php:176
+msgctxt "Background Control"
+msgid "Bottom Center"
+msgstr ""
+
+#: controls/tpbggradient.php:183 controls/tpgradient.php:177
+msgctxt "Background Control"
+msgid "Bottom Left"
+msgstr ""
+
+#: controls/tpbggradient.php:184 controls/tpgradient.php:178
+msgctxt "Background Control"
+msgid "Bottom Right"
+msgstr ""
+
+#: controls/tpbggradient.php:176 controls/tpgradient.php:170
+msgctxt "Background Control"
+msgid "Center Center"
+msgstr ""
+
+#: controls/tpbggradient.php:177 controls/tpgradient.php:171
+msgctxt "Background Control"
+msgid "Center Left"
+msgstr ""
+
+#: controls/tpbggradient.php:178 controls/tpgradient.php:172
+msgctxt "Background Control"
+msgid "Center Right"
+msgstr ""
+
+#: controls/tpbggradient.php:81 controls/tpgradient.php:79
+msgctxt "Background Control"
+msgid "Color"
+msgstr ""
+
+#: controls/tpbggradient.php:63
+msgctxt "Background Control"
+msgid ""
+"Gradient color not work editor mode. If you set gradient color please view "
+"the result live preview page."
+msgstr ""
+
+#: controls/tpbggradient.php:138 controls/tpgradient.php:133
+msgctxt "Background Control"
+msgid "Linear"
+msgstr ""
+
+#: controls/tpbggradient.php:94 controls/tpbggradient.php:120
+#: controls/tpgradient.php:92 controls/tpgradient.php:116
+msgctxt "Background Control"
+msgid "Location"
+msgstr ""
+
+#: controls/tpbggradient.php:173 controls/tpgradient.php:167
+msgctxt "Background Control"
+msgid "Position"
+msgstr ""
+
+#: controls/tpbggradient.php:139 controls/tpgradient.php:134
+msgctxt "Background Control"
+msgid "Radial"
+msgstr ""
+
+#: controls/tpbggradient.php:109
+msgctxt "Background Control"
+msgid "Second Color"
+msgstr ""
+
+#: controls/tpgradient.php:106
+msgctxt "Background Control"
+msgid "Second Color (No effect for custom SVG)"
+msgstr ""
+
+#: controls/tpbggradient.php:62 controls/tpgradient.php:62
+msgctxt "Background Control"
+msgid "Select Color Type"
+msgstr ""
+
+#: controls/tpbggradient.php:84
+msgctxt "Background Control"
+msgid "Start Color"
+msgstr ""
+
+#: controls/tpgradient.php:82
+msgctxt "Background Control"
+msgid "Text Color"
+msgstr ""
+
+#: controls/tpbggradient.php:179 controls/tpgradient.php:173
+msgctxt "Background Control"
+msgid "Top Center"
+msgstr ""
+
+#: controls/tpbggradient.php:180 controls/tpgradient.php:174
+msgctxt "Background Control"
+msgid "Top Left"
+msgstr ""
+
+#: controls/tpbggradient.php:181 controls/tpgradient.php:175
+msgctxt "Background Control"
+msgid "Top Right"
+msgstr ""
+
+#: controls/tpbggradient.php:135 controls/tpgradient.php:130
+msgctxt "Background Control"
+msgid "Type"
+msgstr ""
+
+#: include/elementor/pricing.php:240
+msgid "Basic"
+msgstr ""
+
+#: include/elementor/contact-info.php:130
+#: include/elementor/team-details.php:113 include/elementor/team.php:421
+msgid "Behance"
+msgstr ""
+
+#. Name of the plugin
+msgid "Biddut Core"
+msgstr ""
+
+#: include/elementor/contact-info.php:131
+#: include/elementor/team-details.php:114
+msgid "BitBucket"
+msgstr ""
+
+#: include/elementor/about.php:142 include/elementor/blog-post.php:137
+#: include/elementor/faq.php:135 include/elementor/features-list.php:134
+#: include/elementor/process.php:133 include/elementor/services.php:150
+#: include/elementor/team.php:139 include/elementor/testimonial.php:139
+msgid "Black On/Off"
+msgstr ""
+
+#: include/traits/tp-post-trait.php:61
+msgid "Blog 1"
+msgstr ""
+
+#: include/common-functions.php:2431
+msgid "Blog 2 Col"
+msgstr ""
+
+#: include/common-functions.php:2435
+msgid "Blog 2 Col Slider"
+msgstr ""
+
+#: include/common-functions.php:2432
+msgid "Blog 3 Col"
+msgstr ""
+
+#: include/common-functions.php:2434
+msgid "Blog 3 Col Style 2"
+msgstr ""
+
+#: include/common-functions.php:2430
+msgid "Blog Box"
+msgstr ""
+
+#: include/common-functions.php:2600
+msgid "Blog Full Slider"
+msgstr ""
+
+#: include/common-functions.php:2428 include/common-functions.php:2601
+msgid "Blog Grid"
+msgstr ""
+
+#: include/common-functions.php:2436
+msgid "Blog Large"
+msgstr ""
+
+#: include/common-functions.php:2433 include/common-functions.php:2602
+msgid "Blog List"
+msgstr ""
+
+#: include/common-functions.php:2603
+msgid "Blog Masonary"
+msgstr ""
+
+#: include/common-functions.php:2437
+msgid "Blog Overlay"
+msgstr ""
+
+#: include/elementor/blog-post.php:48
+msgid "Blog Post"
+msgstr ""
+
+#: include/elementor/blog-post-new.php:48
+msgid "Blog Post New"
+msgstr ""
+
+#: include/common-functions.php:2429
+msgid "Blog Slider"
+msgstr ""
+
+#: include/common-functions.php:2438
+msgid "Blog Small"
+msgstr ""
+
+#: include/elementor/services.php:179
+msgid "Border Active"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:646 include/traits/tp-style-trait.php:698
+msgid "Border Color"
+msgstr ""
+
+#: include/elementor/testimonial.php:299
+msgid "Border On/Off"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:666
+msgid "Border Radius"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:1205
+#: include/traits/tp-style-trait.php:1261
+msgid "Border Redius"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:62
+#: include/traits/tp-animation-trait.php:158
+msgid "bounceIn"
+msgstr ""
+
+#: include/elementor/service-box.php:377
+msgid "Box Padding"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:658 include/traits/tp-style-trait.php:709
+#: include/traits/tp-style-trait.php:1189
+#: include/traits/tp-style-trait.php:1245
+msgid "Box Shadow"
+msgstr ""
+
+#: include/elementor/brand.php:48
+msgid "Brand"
+msgstr ""
+
+#: include/elementor/brand.php:142 include/elementor/brand.php:185
+msgid "Brand Item"
+msgstr ""
+
+#: include/elementor/fact.php:281
+msgid "Business"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:261
+#: include/elementor/service-box.php:397 include/elementor/services.php:431
+#: include/elementor/support.php:188
+msgid "Business Stratagy"
+msgstr ""
+
+#: include/elementor/button.php:48 include/elementor/button.php:139
+#: include/elementor/service-box.php:449
+msgid "Button"
+msgstr ""
+
+#: include/elementor/menu-demo.php:182
+msgid "Button 1"
+msgstr ""
+
+#: include/elementor/menu-demo.php:202
+msgid "Button 2"
+msgstr ""
+
+#: include/elementor/button.php:188 include/elementor/service-box.php:501
+msgid "Button link"
+msgstr ""
+
+#: include/elementor/slider.php:362
+msgid "Button Link link"
+msgstr ""
+
+#: include/elementor/button.php:171 include/elementor/service-box.php:484
+#: include/elementor/slider.php:346
+msgid "Button Link Type"
+msgstr ""
+
+#: include/common-functions.php:2202 include/common-functions.php:2204
+#: include/traits-builder.php:36 include/traits-builder.php:38
+#: include/traits-builder.php:123 include/traits-builder.php:125
+#: include/elementor/about.php:373 include/elementor/button.php:158
+#: include/elementor/button.php:160 include/elementor/service-box.php:294
+#: include/elementor/service-box.php:471 include/elementor/service-box.php:473
+#: include/elementor/services.php:346 include/elementor/slider.php:333
+#: include/elementor/slider.php:335
+msgid "Button Text"
+msgstr ""
+
+#: include/elementor/menu-demo.php:180
+msgid "Button Title"
+msgstr ""
+
+#: include/elementor/menu-demo.php:200
+msgid "Button Title 2"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:267
+msgid "Category"
+msgstr ""
+
+#: include/elementor/button.php:233 include/elementor/service-box.php:546
+#: include/elementor/team.php:568 include/traits/tp-query-trait.php:229
+#: include/traits/tp-style-trait.php:871
+msgid "Center"
+msgstr ""
+
+#: include/elementor/testimonial.php:246 include/elementor/testimonial.php:263
+#: include/elementor/testimonial.php:268 include/elementor/testimonial.php:273
+#: include/elementor/testimonial2.php:251
+#: include/elementor/testimonial2.php:268
+#: include/elementor/testimonial2.php:273
+#: include/elementor/testimonial2.php:278
+msgid "CEO at YES Germany"
+msgstr ""
+
+#: include/elementor/check-list.php:157
+msgid "Check - List"
+msgstr ""
+
+#: include/elementor/check-list.php:47
+msgid "Check List"
+msgstr ""
+
+#: include/elementor/choose.php:47
+msgid "Choose"
+msgstr ""
+
+#: include/elementor/choose2.php:51
+msgid "Choose 2"
+msgstr ""
+
+#: include/custom-post-portfolio.php:99 include/custom-post-services.php:99
+msgid "Choose from the most used"
+msgstr ""
+
+#: include/traits/tp-offcanvas-trait.php:25
+msgid "Choose Logo"
+msgstr ""
+
+#: include/traits/tp-offcanvas-trait.php:35
+msgid "Choose Logo White"
+msgstr ""
+
+#: include/elementor/contact-info.php:132
+#: include/elementor/team-details.php:115
+msgid "CodePen"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:176 include/traits/tp-style-trait.php:437
+msgid "Color"
+msgstr ""
+
+#: controls/tpbggradient.php:73
+msgctxt "Color Control"
+msgid "Gradient"
+msgstr ""
+
+#: controls/tpbggradient.php:69
+msgctxt "Color Control"
+msgid "Solid"
+msgstr ""
+
+#: include/common-functions.php:1911 include/common-functions.php:2038
+#: include/common-functions.php:2821 include/traits/tp-column-trait.php:31
+msgid "Columns for Desktop"
+msgstr ""
+
+#: include/common-functions.php:2013 include/common-functions.php:2796
+msgid "Columns for Extra Large Desktop"
+msgstr ""
+
+#: include/common-functions.php:2138 include/common-functions.php:2921
+msgid "Columns for Extra Small Mobile"
+msgstr ""
+
+#: include/common-functions.php:2063 include/common-functions.php:2846
+msgid "Columns for Laptop"
+msgstr ""
+
+#: include/common-functions.php:1931 include/traits/tp-column-trait.php:49
+msgid "Columns for Large"
+msgstr ""
+
+#: include/common-functions.php:1971 include/common-functions.php:2113
+#: include/common-functions.php:2896 include/traits/tp-column-trait.php:85
+msgid "Columns for Mobile"
+msgstr ""
+
+#: include/common-functions.php:1951 include/common-functions.php:2088
+#: include/common-functions.php:2871 include/traits/tp-column-trait.php:67
+msgid "Columns for Tablet"
+msgstr ""
+
+#: include/traits/tp-column-trait.php:103
+msgid "Columns for XS Devices"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:309
+msgid "Comment"
+msgstr ""
+
+#: include/elementor/testimonial.php:264 include/elementor/testimonial.php:269
+#: include/elementor/testimonial.php:274 include/elementor/testimonial2.php:269
+#: include/elementor/testimonial2.php:274
+#: include/elementor/testimonial2.php:279
+msgid ""
+"Construction can be defined as the art of building something. These "
+"construction quotes will put into perspective the fact that construction can "
+"be"
+msgstr ""
+
+#: include/elementor/contact-info.php:307
+#: include/elementor/team-details.php:322
+msgid "Contact - List"
+msgstr ""
+
+#: include/elementor/contact-form.php:47 include/elementor/contact-form.php:161
+msgid "Contact Form"
+msgstr ""
+
+#: include/elementor/contact-info.php:47 include/elementor/team-details.php:252
+msgid "Contact Info"
+msgstr ""
+
+#: include/elementor/contact-info.php:202
+#: include/elementor/team-details.php:216
+msgid "Contact List"
+msgstr ""
+
+#: include/elementor/header-side/header-side-1.php:27
+msgid "Contact us"
+msgstr ""
+
+#: include/elementor/image-hover.php:222
+msgid "Contain"
+msgstr ""
+
+#: include/elementor/check-list.php:146 include/elementor/choose.php:330
+#: include/elementor/choose2.php:161 include/elementor/features-list.php:256
+#: include/elementor/icon-box.php:152 include/elementor/image-animated.php:138
+#: include/elementor/image-hover.php:139 include/traits/tp-query-trait.php:167
+msgid "Content"
+msgstr ""
+
+#: include/elementor/choose2.php:163
+msgid "Content Here"
+msgstr ""
+
+#: include/elementor/check-list.php:149 include/elementor/choose.php:333
+#: include/elementor/features-list.php:259
+msgid "Content here.."
+msgstr ""
+
+#: include/traits/tp-query-trait.php:178
+msgid "Content Limit"
+msgstr ""
+
+#: include/elementor/mission-tab.php:182
+msgid "Content List"
+msgstr ""
+
+#: include/elementor/check-list.php:137 include/elementor/choose.php:203
+#: include/elementor/contact-info.php:203 include/elementor/fact-box.php:147
+#: include/elementor/fact.php:148 include/elementor/features-list.php:153
+#: include/elementor/mission-tab.php:150
+#: include/elementor/portfolio-info-list.php:138
+#: include/elementor/process.php:156 include/elementor/service-box.php:150
+#: include/elementor/services.php:171 include/elementor/skill.php:137
+#: include/elementor/slider.php:192 include/elementor/slider.php:481
+#: include/elementor/support.php:140 include/elementor/team-details.php:217
+msgid "Control all the style settings from Style tab"
+msgstr ""
+
+#: include/elementor/image-hover.php:221
+msgid "Cover"
+msgstr ""
+
+#: include/elementor/cta.php:49
+msgid "CTA"
+msgstr ""
+
+#: include/elementor/cta-2.php:49
+msgid "CTA 02"
+msgstr ""
+
+#: include/elementor/service-box.php:415
+msgid "CTA Info"
+msgstr ""
+
+#: include/common-functions.php:3127 include/elementor/pricing.php:407
+msgid "Currency"
+msgstr ""
+
+#: include/common-functions.php:3132 include/elementor/pricing.php:412
+msgctxt "Currency Symbol"
+msgid "Baht"
+msgstr ""
+
+#: include/common-functions.php:3133 include/elementor/pricing.php:413
+msgctxt "Currency Symbol"
+msgid "BD Taka"
+msgstr ""
+
+#: include/common-functions.php:3134 include/elementor/pricing.php:414
+msgctxt "Currency Symbol"
+msgid "Dollar"
+msgstr ""
+
+#: include/common-functions.php:3135 include/elementor/pricing.php:415
+msgctxt "Currency Symbol"
+msgid "Euro"
+msgstr ""
+
+#: include/common-functions.php:3136 include/elementor/pricing.php:416
+msgctxt "Currency Symbol"
+msgid "Franc"
+msgstr ""
+
+#: include/common-functions.php:3137 include/elementor/pricing.php:417
+msgctxt "Currency Symbol"
+msgid "Guilder"
+msgstr ""
+
+#: include/common-functions.php:3138 include/elementor/pricing.php:418
+msgctxt "Currency Symbol"
+msgid "Krona"
+msgstr ""
+
+#: include/common-functions.php:3139 include/elementor/pricing.php:419
+msgctxt "Currency Symbol"
+msgid "Lira"
+msgstr ""
+
+#: include/common-functions.php:3140 include/elementor/pricing.php:420
+msgctxt "Currency Symbol"
+msgid "Peso"
+msgstr ""
+
+#: include/common-functions.php:3141 include/elementor/pricing.php:421
+msgctxt "Currency Symbol"
+msgid "Pound Sterling"
+msgstr ""
+
+#: include/common-functions.php:3142 include/elementor/pricing.php:422
+msgctxt "Currency Symbol"
+msgid "Real"
+msgstr ""
+
+#: include/common-functions.php:3143 include/elementor/pricing.php:423
+msgctxt "Currency Symbol"
+msgid "Ruble"
+msgstr ""
+
+#: include/common-functions.php:3144 include/elementor/pricing.php:424
+msgctxt "Currency Symbol"
+msgid "Rupee (Indian)"
+msgstr ""
+
+#: include/common-functions.php:3145 include/elementor/pricing.php:425
+msgctxt "Currency Symbol"
+msgid "Shekel"
+msgstr ""
+
+#: include/common-functions.php:3146 include/elementor/pricing.php:426
+msgctxt "Currency Symbol"
+msgid "Won"
+msgstr ""
+
+#: include/common-functions.php:3147 include/elementor/pricing.php:427
+msgctxt "Currency Symbol"
+msgid "Yen/Yuan"
+msgstr ""
+
+#: include/common-functions.php:3148 include/elementor/pricing.php:428
+#: include/traits/tp-query-trait.php:141
+msgid "Custom"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:151
+msgid "Custom Date Format"
+msgstr ""
+
+#: include/common-functions.php:3157 include/elementor/pricing.php:437
+msgid "Custom Symbol"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:136
+msgid "d-m-Y"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:137
+msgid "d/m/Y"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:281
+msgid "Date"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:132
+msgid "Date Format"
+msgstr ""
+
+#: include/traits/tp-offcanvas-trait.php:63
+#: include/traits/tp-query-trait.php:135
+msgid "Default"
+msgstr ""
+
+#: include/elementor/list.php:171 include/elementor/menu-demo.php:158
+msgid "Default-value"
+msgstr ""
+
+#: include/elementor/choose.php:352 include/elementor/features-list.php:275
+#: include/elementor/process.php:293
+msgid "Define"
+msgstr ""
+
+#: include/elementor/contact-info.php:133
+#: include/elementor/team-details.php:116
+msgid "Delicious"
+msgstr ""
+
+#: include/widgets/tp-blog-post-sidebar.php:80
+#: include/widgets/tp-service-list.php:65
+msgid "DESC"
+msgstr ""
+
+#: include/common-functions.php:2341 include/traits/tp-query-trait.php:100
+msgid "Descending"
+msgstr ""
+
+#: include/common-functions.php:1748 include/elementor/about.php:344
+#: include/elementor/contact-info.php:296 include/elementor/faq.php:231
+#: include/elementor/faq2.php:205 include/elementor/icon-box.php:192
+#: include/elementor/process.php:274 include/elementor/service-box.php:267
+#: include/elementor/services.php:319 include/elementor/slider.php:253
+#: include/traits/tp-style-trait.php:850 include/traits/tp-style-trait.php:976
+msgid "Description"
+msgstr ""
+
+#: include/elementor/icon-box.php:195
+msgid "Description here"
+msgstr ""
+
+#: include/elementor/skill.php:172
+msgid "Design"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:115
+#: include/elementor/blog-post-new.php:117 include/elementor/blog-post.php:117
+#: include/elementor/brand.php:119 include/elementor/check-list.php:115
+#: include/elementor/choose.php:115 include/elementor/choose2.php:124
+#: include/elementor/contact-form.php:137
+#: include/elementor/contact-info.php:181 include/elementor/fact-box.php:125
+#: include/elementor/fact.php:125 include/elementor/faq.php:116
+#: include/elementor/faq2.php:126 include/elementor/features-list.php:115
+#: include/elementor/heading.php:132 include/elementor/mission-tab.php:125
+#: include/elementor/portfolio-info-list.php:116
+#: include/elementor/portfolio-slider.php:125 include/elementor/process.php:115
+#: include/elementor/product-elementor.php:117
+#: include/elementor/service-box.php:127 include/elementor/services.php:127
+#: include/elementor/skill.php:115 include/elementor/slider.php:168
+#: include/elementor/support.php:118 include/elementor/team-box.php:119
+#: include/elementor/team.php:119 include/elementor/testimonial.php:118
+#: include/elementor/testimonial2.php:127 include/elementor/video-popup.php:115
+msgid "Design Layout"
+msgstr ""
+
+#: include/elementor/pricing.php:121
+msgid "Design Style"
+msgstr ""
+
+#: include/elementor/team-box.php:167
+msgid "Designation"
+msgstr ""
+
+#: include/elementor/choose.php:355 include/elementor/features-list.php:278
+#: include/elementor/process.php:296
+msgid "Develop"
+msgstr ""
+
+#: include/elementor/slider.php:406
+msgid "Development."
+msgstr ""
+
+#: include/elementor/contact-info.php:134
+#: include/elementor/team-details.php:117
+msgid "DeviantArt"
+msgstr ""
+
+#: include/elementor/contact-info.php:135
+#: include/elementor/team-details.php:118
+msgid "Digg"
+msgstr ""
+
+#: include/elementor/choose.php:349 include/elementor/features-list.php:272
+#: include/elementor/process.php:290
+msgid "Discover"
+msgstr ""
+
+#: include/common-functions.php:2483 include/common-functions.php:2691
+msgid "Dots?"
+msgstr ""
+
+#: include/elementor/contact-info.php:136
+#: include/elementor/team-details.php:119 include/elementor/team.php:434
+msgid "Dribbble"
+msgstr ""
+
+#: include/custom-post-footer.php:44 include/custom-post-header.php:26
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: include/custom-post-portfolio.php:41 include/custom-post-services.php:41
+msgid "Edit Item"
+msgstr ""
+
+#: include/custom-post-portfolio.php:94
+msgid "Edit Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:94
+msgid "Edit Service Category"
+msgstr ""
+
+#: biddut-core.php:202 biddut-core.php:225
+msgid "Elementor"
+msgstr ""
+
+#: include/elementor/contact-info.php:137
+#: include/elementor/header-builder-style-1.php:303
+#: include/elementor/header-builder-style-2.php:323
+#: include/elementor/team-details.php:120
+#: include/elementor/team-details.php:269 include/elementor/team.php:288
+msgid "Email"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:442
+#: include/elementor/header-builder-style-2.php:487
+#: include/elementor/team-details.php:309
+msgid "Email Address"
+msgstr ""
+
+#: include/elementor/team-details.php:327
+msgid "email@gmail.com"
+msgstr ""
+
+#: include/common-functions.php:2642
+msgid "Enable Border Style For Item"
+msgstr ""
+
+#: include/common-functions.php:2627
+msgid "Enable Border Style For Sidebar"
+msgstr ""
+
+#: include/elementor/slider.php:292
+msgid "Enable Inner Shape ?"
+msgstr ""
+
+#: include/elementor/slider.php:464
+msgid "Enable Shape ?"
+msgstr ""
+
+#: include/common-functions.php:2612
+msgid "Enable Sidebar ?"
+msgstr ""
+
+#: include/common-functions.php:2447
+msgid "Enable Style 2"
+msgstr ""
+
+#: include/common-functions.php:2542 include/common-functions.php:2750
+msgid "Enter autoplay speed"
+msgstr ""
+
+#: include/common-functions.php:1579 include/common-functions.php:2205
+#: include/common-functions.php:3214 include/traits-builder.php:39
+#: include/traits-builder.php:126 include/elementor/button.php:161
+#: include/elementor/service-box.php:474 include/elementor/slider.php:336
+#: include/traits/tp-style-trait.php:1052
+msgid "Enter button text"
+msgstr ""
+
+#: include/elementor/team-box.php:170
+msgid "Enter Designation"
+msgstr ""
+
+#: include/elementor/icon-box.php:194
+msgid "Enter Icon Description"
+msgstr ""
+
+#: include/elementor/icon-box.php:165
+msgid "Enter Icon title"
+msgstr ""
+
+#: include/elementor/team-box.php:161
+msgid "Enter Name"
+msgstr ""
+
+#: include/elementor/slider.php:495
+msgid "Enter scroll text"
+msgstr ""
+
+#: include/elementor/slider.php:506
+msgid "Enter scroll url"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:152
+msgid "Enter your custom date format."
+msgstr ""
+
+#: include/elementor/pricing.php:363
+msgid "Exciting Feature"
+msgstr ""
+
+#: include/common-functions.php:2298 include/traits/tp-query-trait.php:44
+msgid "Exclude Categories"
+msgstr ""
+
+#: include/common-functions.php:2309 include/traits/tp-query-trait.php:55
+msgid "Exclude Item"
+msgstr ""
+
+#: include/elementor/contact-info.php:138
+#: include/elementor/team-details.php:121 include/elementor/team.php:314
+msgid "Facebook"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:122
+msgid "Facebook Link"
+msgstr ""
+
+#: include/elementor/fact.php:55
+msgid "Fact"
+msgstr ""
+
+#: include/elementor/fact.php:275 include/elementor/mission-tab.php:212
+msgid "Fact - List"
+msgstr ""
+
+#: include/elementor/fact-box.php:55
+msgid "Fact Box"
+msgstr ""
+
+#: include/elementor/fact-box.php:146
+msgid "Fact Content"
+msgstr ""
+
+#: include/elementor/fact.php:147
+msgid "Fact List"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:251
+msgid "Fade In"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:59
+#: include/traits/tp-animation-trait.php:155
+msgid "fadeInDown"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:60
+#: include/traits/tp-animation-trait.php:156
+msgid "fadeInLeft"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:61
+#: include/traits/tp-animation-trait.php:157
+msgid "fadeInRight"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:58
+#: include/traits/tp-animation-trait.php:154
+msgid "fadeInUp"
+msgstr ""
+
+#: include/elementor/faq.php:45
+msgid "FAQ"
+msgstr ""
+
+#: include/elementor/faq2.php:50
+msgid "FAQ 2"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:565
+#: include/elementor/header-builder-style-2.php:610
+msgid "fb.com"
+msgstr ""
+
+#: include/elementor/pricing.php:361
+msgid "Feature Text"
+msgstr ""
+
+#: include/custom-post-portfolio.php:47 include/custom-post-services.php:47
+msgid "Featured Image"
+msgstr ""
+
+#: include/elementor/pricing.php:252
+msgid "Features"
+msgstr ""
+
+#: include/elementor/features-list.php:267 include/elementor/skill.php:167
+msgid "Features - List"
+msgstr ""
+
+#: include/elementor/about.php:208
+msgid "Features Box List"
+msgstr ""
+
+#: include/elementor/about.php:463 include/elementor/check-list.php:136
+#: include/elementor/features-list.php:47
+#: include/elementor/features-list.php:152 include/elementor/list.php:242
+msgid "Features List"
+msgstr ""
+
+#: include/elementor/about.php:237 include/elementor/advanced-tab.php:146
+#: include/elementor/brand.php:152 include/elementor/choose.php:213
+#: include/elementor/fact.php:158 include/elementor/features-list.php:163
+#: include/elementor/process.php:166 include/elementor/service-box.php:160
+#: include/elementor/services.php:197 include/elementor/slider.php:202
+#: include/elementor/team-details.php:227 include/elementor/team.php:170
+#: include/elementor/testimonial.php:170 include/elementor/testimonial2.php:160
+msgid "Field condition"
+msgstr ""
+
+#: include/custom-post-portfolio.php:55 include/custom-post-services.php:55
+msgid "Filter items list"
+msgstr ""
+
+#: include/common-functions.php:2553 include/common-functions.php:2761
+msgid "Filter?"
+msgstr ""
+
+#: include/elementor/contact-info.php:139
+#: include/elementor/team-details.php:122
+msgid "Flicker"
+msgstr ""
+
+#: include/elementor/team.php:395
+msgid "Flickr"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:682
+msgid "Focus"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:96
+msgid "Font Size"
+msgstr ""
+
+#: include/elementor/fact.php:267
+msgid "Food"
+msgstr ""
+
+#: include/custom-post-footer.php:11 include/custom-post-footer.php:13
+msgid "Footer"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:167
+msgid "Footer - List"
+msgstr ""
+
+#: include/elementor/service-box.php:428
+msgid "For emergency "
+msgstr ""
+
+#: include/widgets/tp-sidebar-form-widget.php:68
+msgid "Form Shortcode:"
+msgstr ""
+
+#: include/elementor/contact-info.php:140
+#: include/elementor/team-details.php:123
+msgid "FourSquare"
+msgstr ""
+
+#: include/elementor/header-builder-style-2.php:825
+msgid "Free"
+msgstr ""
+
+#: include/common-functions.php:3119
+msgid "Free forever,! No credit card required."
+msgstr ""
+
+#: include/traits/tp-offcanvas-trait.php:64
+msgid "Full Width"
+msgstr ""
+
+#: include/elementor/header-side/header-side-1.php:54
+msgid "Get UPdate"
+msgstr ""
+
+#: include/elementor/contact-info.php:141
+#: include/elementor/team-details.php:124 include/elementor/team.php:460
+msgid "Github"
+msgstr ""
+
+#: include/elementor/team-details.php:330
+msgid "gmail@email.com"
+msgstr ""
+
+#: include/elementor/team.php:382
+msgid "Google Plus"
+msgstr ""
+
+#: include/elementor/slider.php:244 include/elementor/slider.php:403
+msgid "Grow business."
+msgstr ""
+
+#: include/common-functions.php:1713 include/elementor/slider.php:423
+#: include/elementor/team.php:528 include/traits/tp-style-trait.php:815
+#: include/traits/tp-style-trait.php:944
+msgid "H1"
+msgstr ""
+
+#: include/common-functions.php:1717 include/elementor/slider.php:427
+#: include/elementor/team.php:532 include/traits/tp-style-trait.php:819
+#: include/traits/tp-style-trait.php:948
+msgid "H2"
+msgstr ""
+
+#: include/common-functions.php:1721 include/elementor/slider.php:431
+#: include/elementor/team.php:536 include/traits/tp-style-trait.php:823
+#: include/traits/tp-style-trait.php:952
+msgid "H3"
+msgstr ""
+
+#: include/common-functions.php:1725 include/elementor/slider.php:435
+#: include/elementor/team.php:540 include/traits/tp-style-trait.php:827
+#: include/traits/tp-style-trait.php:956
+msgid "H4"
+msgstr ""
+
+#: include/common-functions.php:1729 include/elementor/slider.php:439
+#: include/elementor/team.php:544 include/traits/tp-style-trait.php:831
+#: include/traits/tp-style-trait.php:960
+msgid "H5"
+msgstr ""
+
+#: include/common-functions.php:1733 include/elementor/slider.php:443
+#: include/elementor/team.php:548 include/traits/tp-style-trait.php:835
+#: include/traits/tp-style-trait.php:964
+msgid "H6"
+msgstr ""
+
+#: include/custom-post-header.php:11 include/custom-post-header.php:13
+#: include/elementor/pricing.php:157
+msgid "Header"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:55
+msgid "Header Builder 1"
+msgstr ""
+
+#: include/elementor/header-builder-style-2.php:55
+msgid "Header Builder 2"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:174
+#: include/elementor/header-builder-style-2.php:194
+msgid "Header Info"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:228
+#: include/elementor/header-builder-style-2.php:248
+msgid "Header One Page Active?"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:192
+#: include/elementor/header-builder-style-2.php:212
+msgid "Header Right Switch"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:204
+#: include/elementor/header-builder-style-2.php:224
+msgid "Header Search Switch"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:181
+#: include/elementor/header-builder-style-2.php:201
+msgid "Header Top Switch"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:275
+#: include/elementor/header-builder-style-2.php:295
+msgid "Header Topbar Info"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:216
+#: include/elementor/header-builder-style-2.php:236
+msgid "Header Transparent Switch"
+msgstr ""
+
+#: include/elementor/heading.php:57
+msgid "Heading"
+msgstr ""
+
+#: include/common-functions.php:2461 include/common-functions.php:2669
+#: include/elementor/image-hover.php:194
+msgid "Height"
+msgstr ""
+
+#: include/common-functions.php:1567 include/common-functions.php:1671
+#: include/common-functions.php:2450 include/common-functions.php:2486
+#: include/common-functions.php:2500 include/common-functions.php:2579
+#: include/common-functions.php:2615 include/common-functions.php:2630
+#: include/common-functions.php:2645 include/common-functions.php:2660
+#: include/common-functions.php:2694 include/common-functions.php:2708
+#: include/common-functions.php:3202 include/elementor/about.php:145
+#: include/elementor/about.php:616 include/elementor/app-download.php:185
+#: include/elementor/blog-post-new.php:247 include/elementor/blog-post.php:140
+#: include/elementor/blog-post.php:170 include/elementor/button.php:149
+#: include/elementor/cta.php:184 include/elementor/faq.php:138
+#: include/elementor/features-list.php:137
+#: include/elementor/features-list.php:304
+#: include/elementor/header-builder-style-1.php:184
+#: include/elementor/header-builder-style-1.php:195
+#: include/elementor/header-builder-style-1.php:207
+#: include/elementor/header-builder-style-1.php:219
+#: include/elementor/header-builder-style-1.php:231
+#: include/elementor/header-builder-style-2.php:204
+#: include/elementor/header-builder-style-2.php:215
+#: include/elementor/header-builder-style-2.php:227
+#: include/elementor/header-builder-style-2.php:239
+#: include/elementor/header-builder-style-2.php:251
+#: include/elementor/pricing.php:144 include/elementor/pricing.php:262
+#: include/elementor/process.php:136 include/elementor/process.php:322
+#: include/elementor/product-elementor.php:247
+#: include/elementor/service-box.php:462 include/elementor/services.php:153
+#: include/elementor/team-details.php:352 include/elementor/team.php:142
+#: include/elementor/testimonial.php:142 include/elementor/testimonial.php:302
+#: include/elementor/testimonial.php:367 include/elementor/testimonial2.php:178
+#: include/traits/tp-query-trait.php:170 include/traits/tp-query-trait.php:212
+#: include/traits/tp-query-trait.php:270 include/traits/tp-query-trait.php:284
+#: include/traits/tp-query-trait.php:298 include/traits/tp-query-trait.php:312
+#: include/traits/tp-style-trait.php:772 include/traits/tp-style-trait.php:908
+#: include/traits/tp-style-trait.php:1040
+msgid "Hide"
+msgstr ""
+
+#: include/elementor/contact-info.php:142
+#: include/elementor/team-details.php:125
+msgid "Houzz"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:449 include/traits/tp-style-trait.php:1217
+msgid "Hover"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://themepure.net/"
+msgstr ""
+
+#: include/common-functions.php:157 include/common-functions.php:1610
+#: include/common-functions.php:2235 include/common-functions.php:3245
+#: include/traits-builder.php:69 include/traits-builder.php:156
+#: include/elementor/about.php:409 include/elementor/button.php:193
+#: include/elementor/list.php:212 include/elementor/portfolio-slider.php:226
+#: include/elementor/service-box.php:331 include/elementor/service-box.php:506
+#: include/elementor/services.php:382 include/elementor/slider.php:367
+#: include/traits/tp-style-trait.php:1083
+msgid "https://your-link.com"
+msgstr ""
+
+#: include/common-functions.php:31 include/common-functions.php:67
+#: include/common-functions.php:2958 include/common-functions.php:3034
+#: include/elementor/about.php:264 include/elementor/advanced-tab.php:167
+#: include/elementor/choose.php:233 include/elementor/contact-info.php:218
+#: include/elementor/fact.php:181 include/elementor/features-list.php:183
+#: include/elementor/header-builder-style-1.php:482
+#: include/elementor/header-builder-style-2.php:527
+#: include/elementor/pricing.php:170 include/elementor/pricing.php:293
+#: include/elementor/process.php:186 include/elementor/service-box.php:180
+#: include/elementor/services.php:219 include/traits/tp-icon-trait.php:22
+#: include/traits/tp-icon-trait.php:66 include/traits/tp-style-trait.php:78
+msgid "Icon"
+msgstr ""
+
+#: include/elementor/icon-box.php:54
+msgid "Icon Box"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:85
+msgid "Icon Color"
+msgstr ""
+
+#: include/elementor/icon-box.php:164
+msgid "Icon title"
+msgstr ""
+
+#: include/common-functions.php:2350 include/traits/tp-query-trait.php:109
+msgid "Ignore Sticky Posts"
+msgstr ""
+
+#: include/common-functions.php:30 include/common-functions.php:2957
+#: include/common-functions.php:3033 include/elementor/about.php:263
+#: include/elementor/advanced-tab.php:166 include/elementor/brand.php:167
+#: include/elementor/choose.php:232 include/elementor/contact-info.php:217
+#: include/elementor/fact.php:180 include/elementor/features-list.php:182
+#: include/elementor/header-builder-style-1.php:481
+#: include/elementor/header-builder-style-2.php:526
+#: include/elementor/image-hover.php:147 include/elementor/menu-demo.php:167
+#: include/elementor/pricing.php:169 include/elementor/pricing.php:292
+#: include/elementor/process.php:185 include/elementor/service-box.php:179
+#: include/elementor/services.php:218 include/elementor/team.php:196
+#: include/traits/tp-icon-trait.php:21 include/traits/tp-style-trait.php:122
+#: include/traits/tp-style-trait.php:324 include/traits/tp-style-trait.php:345
+msgid "Image"
+msgstr ""
+
+#: include/elementor/app-download.php:175
+msgid "Image and Shape"
+msgstr ""
+
+#: include/elementor/image-animated.php:50
+msgid "Image Animated"
+msgstr ""
+
+#: include/elementor/about-image.php:150
+msgid "Image Content"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:148
+msgid "Image Height"
+msgstr ""
+
+#: include/elementor/image-hover.php:50
+msgid "Image Hover"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:109
+msgid "Image Link"
+msgstr ""
+
+#: include/elementor/menu-demo.php:146
+msgid "Image List"
+msgstr ""
+
+#: include/elementor/image-hover.php:164
+#: include/traits/tp-offcanvas-trait.php:52
+msgid "Image Size"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:130
+msgid "Image Width"
+msgstr ""
+
+#: include/common-functions.php:2287 include/traits/tp-query-trait.php:33
+msgid "Include Categories"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:66
+msgid "Include Item"
+msgstr ""
+
+#: include/common-functions.php:2511 include/common-functions.php:2719
+msgid "Infinite?"
+msgstr ""
+
+#: include/elementor/list.php:146
+msgid "Info List"
+msgstr ""
+
+#: include/elementor/choose2.php:150
+msgid "Info Section"
+msgstr ""
+
+#: include/elementor/contact-info.php:299
+msgid "info@company.com"
+msgstr ""
+
+#: include/elementor/team.php:188
+msgid "Information"
+msgstr ""
+
+#: include/custom-post-portfolio.php:51 include/custom-post-services.php:51
+msgid "Insert into item"
+msgstr ""
+
+#: include/elementor/contact-info.php:143
+#: include/elementor/team-details.php:126 include/elementor/team.php:342
+msgid "Instagram"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:130
+msgid "Instagram Link"
+msgstr ""
+
+#: include/elementor/about.php:449 include/elementor/about.php:494
+msgid "Intuitive dashboard"
+msgstr ""
+
+#: include/custom-post-portfolio.php:35 include/custom-post-services.php:35
+msgid "Item Archives"
+msgstr ""
+
+#: include/custom-post-portfolio.php:53 include/custom-post-services.php:53
+msgid "Items list"
+msgstr ""
+
+#: include/custom-post-portfolio.php:54 include/custom-post-services.php:54
+msgid "Items list navigation"
+msgstr ""
+
+#: include/elementor/team.php:226
+msgid "Job Title"
+msgstr ""
+
+#: include/elementor/contact-info.php:144
+#: include/elementor/team-details.php:127
+msgid "JS Fiddle"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:150
+msgid "Label:"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:124
+#: include/elementor/blog-post-new.php:126 include/elementor/blog-post.php:126
+#: include/elementor/brand.php:128 include/elementor/check-list.php:124
+#: include/elementor/choose.php:124 include/elementor/choose2.php:133
+#: include/elementor/contact-form.php:146
+#: include/elementor/contact-info.php:190 include/elementor/fact-box.php:134
+#: include/elementor/fact.php:134 include/elementor/faq.php:125
+#: include/elementor/faq2.php:135 include/elementor/features-list.php:124
+#: include/elementor/heading.php:141 include/elementor/mission-tab.php:134
+#: include/elementor/portfolio-info-list.php:125
+#: include/elementor/portfolio-slider.php:134 include/elementor/pricing.php:131
+#: include/elementor/process.php:124
+#: include/elementor/product-elementor.php:126
+#: include/elementor/service-box.php:136 include/elementor/services.php:136
+#: include/elementor/skill.php:124 include/elementor/slider.php:177
+#: include/elementor/support.php:127 include/elementor/team-box.php:128
+#: include/elementor/team.php:128 include/elementor/testimonial.php:127
+#: include/elementor/testimonial2.php:136 include/elementor/video-popup.php:124
+msgid "Layout 1"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:125
+#: include/elementor/blog-post-new.php:127 include/elementor/blog-post.php:127
+#: include/elementor/brand.php:129 include/elementor/choose.php:125
+#: include/elementor/contact-form.php:147 include/elementor/fact.php:135
+#: include/elementor/faq.php:126 include/elementor/faq2.php:136
+#: include/elementor/features-list.php:125 include/elementor/heading.php:142
+#: include/elementor/portfolio-slider.php:135 include/elementor/pricing.php:132
+#: include/elementor/product-elementor.php:127
+#: include/elementor/service-box.php:137 include/elementor/services.php:137
+#: include/elementor/slider.php:178 include/elementor/team.php:129
+#: include/elementor/testimonial.php:128 include/elementor/testimonial2.php:137
+#: include/elementor/video-popup.php:125
+msgid "Layout 2"
+msgstr ""
+
+#: include/elementor/blog-post-new.php:128 include/elementor/blog-post.php:128
+#: include/elementor/choose.php:126 include/elementor/contact-form.php:148
+#: include/elementor/heading.php:143 include/elementor/portfolio-slider.php:136
+#: include/elementor/product-elementor.php:128
+#: include/elementor/services.php:138 include/elementor/slider.php:179
+#: include/elementor/team.php:130 include/elementor/testimonial.php:129
+msgid "Layout 3"
+msgstr ""
+
+#: include/elementor/choose.php:127 include/elementor/portfolio-slider.php:137
+#: include/elementor/services.php:139 include/elementor/slider.php:180
+msgid "Layout 4"
+msgstr ""
+
+#: include/elementor/choose.php:128 include/elementor/services.php:140
+msgid "Layout 5"
+msgstr ""
+
+#: include/elementor/choose.php:129
+msgid "Layout 6"
+msgstr ""
+
+#: include/elementor/service-box.php:297 include/elementor/services.php:349
+msgid "Learn More"
+msgstr ""
+
+#: include/common-functions.php:2279 include/traits/tp-query-trait.php:25
+msgid "Leave blank or enter -1 for all."
+msgstr ""
+
+#: include/elementor/button.php:229 include/elementor/service-box.php:542
+#: include/elementor/team.php:564 include/traits/tp-query-trait.php:225
+#: include/traits/tp-style-trait.php:867
+msgid "Left"
+msgstr ""
+
+#: include/elementor/about.php:219
+msgid "Light Version"
+msgstr ""
+
+#: include/common-functions.php:152 include/elementor/list.php:207
+msgid "Link"
+msgstr ""
+
+#: include/elementor/list.php:192 include/elementor/team-details.php:263
+msgid "Link Type"
+msgstr ""
+
+#: include/elementor/contact-info.php:145
+#: include/elementor/team-details.php:128 include/elementor/team.php:356
+msgid "LinkedIn"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:134
+msgid "Linkedin Link"
+msgstr ""
+
+#: include/elementor/team.php:254
+msgid "Links"
+msgstr ""
+
+#: include/elementor/list.php:52
+msgid "List"
+msgstr ""
+
+#: include/elementor/list.php:156
+msgid "List Active"
+msgstr ""
+
+#: include/elementor/choose.php:202
+msgid "List Item"
+msgstr ""
+
+#: include/elementor/about.php:476
+msgid "List Title"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:159
+msgid "Liza Olivares"
+msgstr ""
+
+#: include/elementor/skill.php:175
+msgid "Logo"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:261
+#: include/elementor/header-builder-style-2.php:281
+msgid "Logo Width"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:400
+#: include/elementor/header-builder-style-2.php:445
+msgid "Lorem ipsum dolor sit amet consectetur..."
+msgstr ""
+
+#: include/traits/tp-query-trait.php:138
+msgid "m-d-Y"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:139
+msgid "m/d/Y"
+msgstr ""
+
+#: include/elementor/slider.php:191
+msgid "Main Slider"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:285 include/traits/tp-style-trait.php:376
+#: include/traits/tp-style-trait.php:522 include/traits/tp-style-trait.php:568
+#: include/traits/tp-style-trait.php:733 include/traits/tp-style-trait.php:1288
+msgid "Margin"
+msgstr ""
+
+#: include/elementor/fact.php:289
+msgid "Marketing"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:267
+#: include/elementor/service-box.php:403 include/elementor/services.php:437
+#: include/elementor/support.php:194
+msgid "Marketing & Reporting"
+msgstr ""
+
+#: include/elementor/slider.php:409
+msgid "Marketing."
+msgstr ""
+
+#: include/elementor/list.php:253
+msgid "Mauris commodo"
+msgstr ""
+
+#: include/elementor/contact-info.php:146
+#: include/elementor/team-details.php:129
+msgid "Medium"
+msgstr ""
+
+#: include/elementor/menu-demo.php:48
+msgid "Mega Menu Demo"
+msgstr ""
+
+#: include/elementor/team.php:160
+msgid "Members"
+msgstr ""
+
+#: include/elementor/menu-demo.php:225
+msgid "Menu Item 1"
+msgstr ""
+
+#: include/elementor/menu-demo.php:228
+msgid "Menu Item 2"
+msgstr ""
+
+#: include/elementor/menu-demo.php:231
+msgid "Menu Item 3"
+msgstr ""
+
+#: include/elementor/menu-demo.php:220
+msgid "Menu List"
+msgstr ""
+
+#: include/elementor/mission-tab.php:160
+msgid "Menu Title"
+msgstr ""
+
+#: include/elementor/mission-tab.php:55
+msgid "Mission Tab"
+msgstr ""
+
+#: include/elementor/pricing.php:463
+msgid "Month / Year"
+msgstr ""
+
+#: include/elementor/menu-demo.php:190
+msgid "Multipage URL"
+msgstr ""
+
+#: include/elementor/team-box.php:158
+msgid "Name"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:305
+#: include/elementor/header-builder-style-2.php:325
+msgid "needhelp@company.com"
+msgstr ""
+
+#: include/elementor/list.php:247
+msgid "Neque sodales"
+msgstr ""
+
+#: include/custom-post-footer.php:45 include/custom-post-header.php:27
+#, php-format
+msgid "New %s"
+msgstr ""
+
+#: include/custom-post-portfolio.php:40 include/custom-post-services.php:40
+msgid "New Item"
+msgstr ""
+
+#: include/custom-post-portfolio.php:92
+msgid "New Portfolio Category Name"
+msgstr ""
+
+#: include/custom-post-services.php:92
+msgid "New Service Category Name"
+msgstr ""
+
+#: page-settings/manager.php:24
+msgid "New Tab"
+msgstr ""
+
+#: include/elementor/newsletter.php:151
+msgid "Newsletter Shortcode"
+msgstr ""
+
+#: include/common-functions.php:2193 include/common-functions.php:2353
+#: include/common-functions.php:2514 include/common-functions.php:2528
+#: include/common-functions.php:2556 include/common-functions.php:2722
+#: include/common-functions.php:2736 include/common-functions.php:2764
+#: include/traits-builder.php:27 include/traits-builder.php:114
+#: include/elementor/about.php:222 include/elementor/about.php:360
+#: include/elementor/advanced-tab.php:271 include/elementor/list.php:182
+#: include/elementor/portfolio-slider.php:197
+#: include/elementor/service-box.php:284 include/elementor/services.php:182
+#: include/elementor/services.php:336 include/elementor/slider.php:295
+#: include/elementor/slider.php:323 include/elementor/slider.php:467
+#: include/elementor/team.php:264 include/traits/tp-animation-trait.php:45
+#: include/traits/tp-animation-trait.php:141
+#: include/traits/tp-animation-trait.php:237
+#: include/traits/tp-query-trait.php:112
+msgid "No"
+msgstr ""
+
+#: include/custom-post-footer.php:49 include/custom-post-header.php:31
+#, php-format
+msgid "No %s found"
+msgstr ""
+
+#: include/custom-post-footer.php:50 include/custom-post-header.php:32
+#, php-format
+msgid "No %s found in Trash"
+msgstr ""
+
+#: include/elementor/contact-form.php:110
+#: include/elementor/contact-info.php:120
+msgid "No contact form found"
+msgstr ""
+
+#: include/custom-post-portfolio.php:103
+msgid "No Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:103
+msgid "No Service Category"
+msgstr ""
+
+#: include/common-functions.php:3131 include/elementor/image-hover.php:220
+#: include/elementor/list.php:160 include/elementor/pricing.php:411
+#: include/elementor/team-details.php:266
+msgid "None"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:429 include/traits/tp-style-trait.php:607
+#: include/traits/tp-style-trait.php:1161
+msgid "Normal"
+msgstr ""
+
+#: include/custom-post-portfolio.php:102 include/custom-post-services.php:102
+msgid "Not Found"
+msgstr ""
+
+#: include/custom-post-portfolio.php:45 include/custom-post-services.php:45
+msgid "Not found"
+msgstr ""
+
+#: include/custom-post-portfolio.php:46 include/custom-post-services.php:46
+msgid "Not found in Trash"
+msgstr ""
+
+#: include/elementor/choose2.php:170 include/elementor/fact-box.php:156
+#: include/elementor/fact.php:244 include/elementor/service-box.php:435
+#: include/elementor/skill.php:156
+msgid "Number"
+msgstr ""
+
+#: include/elementor/image-hover.php:217
+msgid "Object Fit"
+msgstr ""
+
+#: include/elementor/pricing.php:386
+msgid "Obsolete Feature"
+msgstr ""
+
+#: include/traits/tp-offcanvas-trait.php:17
+msgid "Offcanvas"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:369
+#: include/elementor/header-builder-style-2.php:414
+msgid "Offcanvas Controls"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:467
+#: include/elementor/header-builder-style-2.php:512
+msgid "Offcanvas Social"
+msgstr ""
+
+#: include/common-functions.php:2319 include/traits/tp-query-trait.php:78
+msgid "Offset"
+msgstr ""
+
+#: include/elementor/menu-demo.php:210
+msgid "Onepage URL"
+msgstr ""
+
+#: include/common-functions.php:2337 include/traits/tp-query-trait.php:96
+msgid "Order"
+msgstr ""
+
+#: include/common-functions.php:2327 include/traits/tp-query-trait.php:86
+msgid "Order By"
+msgstr ""
+
+#: include/template/single-campaign.php:66
+msgid "our goal"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:297 include/traits/tp-style-trait.php:387
+#: include/traits/tp-style-trait.php:510 include/traits/tp-style-trait.php:556
+#: include/traits/tp-style-trait.php:722 include/traits/tp-style-trait.php:1277
+msgid "Padding"
+msgstr ""
+
+#: include/common-functions.php:2576 include/common-functions.php:2657
+msgid "Pagination"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:221
+msgid "Pagination Alignment"
+msgstr ""
+
+#: include/elementor/blog-post-new.php:244 include/elementor/blog-post.php:167
+#: include/elementor/product-elementor.php:244
+#: include/traits/tp-query-trait.php:209
+msgid "Pagination On/Off"
+msgstr ""
+
+#: include/custom-post-portfolio.php:90 include/custom-post-services.php:90
+msgid "Parent Item"
+msgstr ""
+
+#: include/custom-post-portfolio.php:36 include/custom-post-portfolio.php:91
+#: include/custom-post-services.php:36 include/custom-post-services.php:91
+msgid "Parent Item:"
+msgstr ""
+
+#: include/common-functions.php:3185
+msgid "Per Month"
+msgstr ""
+
+#: include/common-functions.php:3183
+msgid "Period"
+msgstr ""
+
+#: include/elementor/header-builder-style-2.php:334
+#: include/elementor/team.php:301
+msgid "Phone"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:430
+#: include/elementor/header-builder-style-2.php:475
+#: include/elementor/team-details.php:268
+#: include/elementor/team-details.php:295
+msgid "Phone Number"
+msgstr ""
+
+#: biddut-core.php:249
+msgid "PHP"
+msgstr ""
+
+#: include/elementor/contact-info.php:147
+#: include/elementor/team-details.php:130 include/elementor/team.php:447
+msgid "Pinterest"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:634
+msgid "Placeholder Color"
+msgstr ""
+
+#: include/elementor/app-download.php:162
+msgid "Play Store URL"
+msgstr ""
+
+#: include/elementor/newsletter.php:244
+msgid "Please insert shortcode."
+msgstr ""
+
+#: include/elementor/contact-form.php:236
+#: include/elementor/contact-form.php:291
+#: include/elementor/contact-form.php:334
+msgid "Please Select contact form."
+msgstr ""
+
+#: include/custom-post-portfolio.php:100
+msgid "Popular Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:100
+msgid "Popular Service Category"
+msgstr ""
+
+#: include/custom-post-portfolio.php:32 include/custom-post-portfolio.php:59
+msgid "Portfolio"
+msgstr ""
+
+#: include/custom-post-portfolio.php:88
+msgid "Portfolio Categories"
+msgstr ""
+
+#: include/custom-post-portfolio.php:104
+msgid "Portfolio Category list"
+msgstr ""
+
+#: include/custom-post-portfolio.php:105
+msgid "Portfolio Category list navigation"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:47
+#: include/elementor/portfolio-info-list.php:137
+msgid "Portfolio Info List"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:221
+msgid "Portfolio Link link"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:206
+msgid "Portfolio Link Type"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:256
+msgid "Portfolio List"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:51
+#: include/elementor/portfolio-slider.php:151
+msgid "Portfolio Slider"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:172
+msgid "Portfolio Sub Title"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:183
+msgid "Portfolio Title"
+msgstr ""
+
+#: include/custom-post-portfolio.php:31 include/custom-post-portfolio.php:33
+#: include/custom-post-portfolio.php:34
+msgid "Portfolios"
+msgstr ""
+
+#: include/common-functions.php:2278 include/traits/tp-query-trait.php:24
+msgid "Posts Per Page"
+msgstr ""
+
+#: include/common-functions.php:3171 include/elementor/pricing.php:451
+msgid "Price"
+msgstr ""
+
+#: include/common-functions.php:3116
+msgid "Price Description"
+msgstr ""
+
+#: include/common-functions.php:3106
+msgid "Price Title"
+msgstr ""
+
+#: include/elementor/pricing.php:53 include/elementor/pricing.php:399
+msgid "Pricing"
+msgstr ""
+
+#: include/elementor/process.php:47
+msgid "Process"
+msgstr ""
+
+#: include/elementor/process.php:155
+msgid "Process List"
+msgstr ""
+
+#: include/elementor/choose.php:323 include/elementor/features-list.php:249
+#: include/elementor/process.php:267
+msgid "Process Title"
+msgstr ""
+
+#: include/elementor/choose.php:344 include/elementor/process.php:285
+msgid "Processs - List"
+msgstr ""
+
+#: include/elementor/contact-info.php:148
+#: include/elementor/team-details.php:131
+msgid "Product Hunt"
+msgstr ""
+
+#: include/elementor/product-elementor.php:48
+msgid "Product Post"
+msgstr ""
+
+#: include/elementor/team-details.php:377
+msgid "Profile Link"
+msgstr ""
+
+#: include/elementor/team-details.php:365
+msgid "Profile Name"
+msgstr ""
+
+#: include/elementor/testimonial2.php:175
+msgid "Quote Switch"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:364
+msgid "Radius"
+msgstr ""
+
+#: include/template/single-campaign.php:70
+msgid "Raised"
+msgstr ""
+
+#: include/elementor/testimonial.php:234 include/elementor/testimonial.php:262
+#: include/elementor/testimonial.php:267 include/elementor/testimonial.php:272
+#: include/elementor/testimonial2.php:238
+#: include/elementor/testimonial2.php:267
+#: include/elementor/testimonial2.php:272
+#: include/elementor/testimonial2.php:277
+msgid "Rasalina William"
+msgstr ""
+
+#: include/elementor/about.php:375 include/traits/tp-query-trait.php:198
+msgid "Read More"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:196
+msgid "Read More Button"
+msgstr ""
+
+#: include/elementor/contact-info.php:149
+#: include/elementor/team-details.php:132
+msgid "Reddit"
+msgstr ""
+
+#: include/custom-post-portfolio.php:49 include/custom-post-services.php:49
+msgid "Remove featured image"
+msgstr ""
+
+#: include/elementor/faq.php:241 include/elementor/faq2.php:215
+msgid "Repeater Accordion"
+msgstr ""
+
+#: include/elementor/testimonial.php:223 include/elementor/testimonial2.php:226
+msgid "Review Content"
+msgstr ""
+
+#: include/elementor/testimonial.php:160 include/elementor/testimonial.php:257
+#: include/elementor/testimonial2.php:150
+#: include/elementor/testimonial2.php:262
+msgid "Review List"
+msgstr ""
+
+#: include/elementor/testimonial.php:244 include/elementor/testimonial2.php:249
+msgid "Reviewer Designation"
+msgstr ""
+
+#: include/elementor/testimonial.php:207 include/elementor/testimonial2.php:210
+msgid "Reviewer Image"
+msgstr ""
+
+#: include/elementor/testimonial.php:232 include/elementor/testimonial2.php:236
+msgid "Reviewer Name"
+msgstr ""
+
+#: include/elementor/button.php:237 include/elementor/service-box.php:550
+#: include/elementor/team.php:572 include/traits/tp-query-trait.php:233
+#: include/traits/tp-style-trait.php:875
+msgid "Right"
+msgstr ""
+
+#: include/common-functions.php:1912 include/common-functions.php:2039
+#: include/common-functions.php:2822 include/traits/tp-column-trait.php:32
+msgid "Screen width equal to or greater than 1200px"
+msgstr ""
+
+#: include/common-functions.php:2014 include/common-functions.php:2797
+msgid "Screen width equal to or greater than 1920px"
+msgstr ""
+
+#: include/common-functions.php:1952 include/common-functions.php:2089
+#: include/common-functions.php:2872 include/traits/tp-column-trait.php:68
+msgid "Screen width equal to or greater than 768px"
+msgstr ""
+
+#: include/common-functions.php:1932 include/common-functions.php:2064
+#: include/common-functions.php:2847 include/traits/tp-column-trait.php:50
+msgid "Screen width equal to or greater than 992px"
+msgstr ""
+
+#: include/common-functions.php:2139 include/common-functions.php:2922
+msgid "Screen width less than 575px"
+msgstr ""
+
+#: include/common-functions.php:2114 include/common-functions.php:2897
+msgid "Screen width less than 767"
+msgstr ""
+
+#: include/common-functions.php:1972 include/traits/tp-column-trait.php:86
+#: include/traits/tp-column-trait.php:104
+msgid "Screen width less than 767px"
+msgstr ""
+
+#: include/elementor/slider.php:480
+msgid "Scroll"
+msgstr ""
+
+#: include/elementor/slider.php:494
+msgid "SCROLL DOWN"
+msgstr ""
+
+#: include/elementor/slider.php:492
+msgid "Scroll Text"
+msgstr ""
+
+#: include/elementor/slider.php:503
+msgid "Scroll URL"
+msgstr ""
+
+#: include/custom-post-footer.php:48 include/custom-post-header.php:30
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+#: include/menu/menu.php:30
+msgid "Search icon..."
+msgstr ""
+
+#: include/custom-post-portfolio.php:44 include/custom-post-services.php:44
+msgid "Search Item"
+msgstr ""
+
+#: include/custom-post-portfolio.php:101
+msgid "Search Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:101
+msgid "Search Service Category"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:257
+msgid "Section Template"
+msgstr ""
+
+#: include/common-functions.php:1668 include/traits/tp-style-trait.php:769
+#: include/traits/tp-style-trait.php:905
+msgid "Section Title & Content"
+msgstr ""
+
+#: include/elementor/about.php:333 include/elementor/about.php:446
+#: include/elementor/about.php:478 include/elementor/about.php:491
+msgid "See the action in live"
+msgstr ""
+
+#: include/common-functions.php:2299 include/traits/tp-query-trait.php:45
+msgid "Select a category to exclude"
+msgstr ""
+
+#: include/common-functions.php:2288 include/traits/tp-query-trait.php:34
+msgid "Select a category to include or leave blank for all."
+msgstr ""
+
+#: include/elementor/advanced-tab.php:258
+msgid "Select a section template for as tab content"
+msgstr ""
+
+#: include/menu/menu.php:74
+msgid "Select A Template"
+msgstr ""
+
+#: include/elementor/about.php:426
+msgid "Select About Link Page"
+msgstr ""
+
+#: include/elementor/slider.php:384
+msgid "Select Button Link Page"
+msgstr ""
+
+#: include/elementor/button.php:211 include/elementor/service-box.php:524
+msgid "Select Button Page"
+msgstr ""
+
+#: include/elementor/contact-form.php:104
+#: include/elementor/contact-form.php:168
+#: include/elementor/contact-info.php:114
+msgid "Select Form"
+msgstr ""
+
+#: include/common-functions.php:26 include/common-functions.php:2953
+#: include/common-functions.php:3029 include/elementor/about.php:259
+#: include/elementor/advanced-tab.php:162 include/elementor/choose.php:228
+#: include/elementor/contact-info.php:213 include/elementor/fact.php:176
+#: include/elementor/features-list.php:178
+#: include/elementor/header-builder-style-1.php:477
+#: include/elementor/header-builder-style-2.php:522
+#: include/elementor/pricing.php:165 include/elementor/pricing.php:288
+#: include/elementor/process.php:181 include/elementor/service-box.php:175
+#: include/elementor/services.php:214 include/traits/tp-icon-trait.php:17
+msgid "Select Icon Type"
+msgstr ""
+
+#: include/common-functions.php:2425 include/common-functions.php:2597
+#: include/elementor/advanced-tab.php:121
+#: include/elementor/blog-post-new.php:123 include/elementor/blog-post.php:123
+#: include/elementor/brand.php:125 include/elementor/check-list.php:121
+#: include/elementor/choose.php:121 include/elementor/choose2.php:130
+#: include/elementor/contact-form.php:143
+#: include/elementor/contact-info.php:187 include/elementor/fact-box.php:131
+#: include/elementor/fact.php:131 include/elementor/faq.php:122
+#: include/elementor/faq2.php:132 include/elementor/features-list.php:121
+#: include/elementor/heading.php:138 include/elementor/mission-tab.php:131
+#: include/elementor/portfolio-info-list.php:122
+#: include/elementor/portfolio-slider.php:131 include/elementor/pricing.php:128
+#: include/elementor/process.php:121
+#: include/elementor/product-elementor.php:123
+#: include/elementor/service-box.php:133 include/elementor/services.php:133
+#: include/elementor/skill.php:121 include/elementor/slider.php:174
+#: include/elementor/support.php:124 include/elementor/team-box.php:125
+#: include/elementor/team.php:125 include/elementor/testimonial.php:124
+#: include/elementor/testimonial2.php:133 include/elementor/video-popup.php:121
+#: include/traits/tp-post-trait.php:58 include/traits/tp-style-trait.php:31
+msgid "Select Layout"
+msgstr ""
+
+#: include/elementor/list.php:228
+msgid "Select Link Page"
+msgstr ""
+
+#: include/common-functions.php:173
+msgid "Select Page"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:242
+msgid "Select Portfolio Link Page"
+msgstr ""
+
+#: include/elementor/testimonial.php:188 include/elementor/testimonial2.php:191
+msgid "Select Rating Count"
+msgstr ""
+
+#: include/elementor/service-box.php:348 include/elementor/services.php:398
+msgid "Select Service Link Page"
+msgstr ""
+
+#: include/traits/tp-offcanvas-trait.php:84
+msgid "Select Template"
+msgstr ""
+
+#: include/traits/tp-offcanvas-trait.php:60
+msgid "Select Type"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:444
+#: include/elementor/header-builder-style-2.php:489
+#: include/elementor/team-details.php:255
+#: include/elementor/team-details.php:311
+msgid "seomy@gmail.com"
+msgstr ""
+
+#: include/custom-post-portfolio.php:97 include/custom-post-services.php:97
+msgid "Separate items with commas"
+msgstr ""
+
+#: include/custom-post-services.php:32 include/custom-post-services.php:59
+msgid "Service"
+msgstr ""
+
+#: include/custom-post-services.php:88
+msgid "Service Categories"
+msgstr ""
+
+#: include/custom-post-services.php:104
+msgid "Service Category list"
+msgstr ""
+
+#: include/custom-post-services.php:105
+msgid "Service Category list navigation"
+msgstr ""
+
+#: include/elementor/service-box.php:326 include/elementor/services.php:377
+msgid "Service Link link"
+msgstr ""
+
+#: include/elementor/service-box.php:309 include/elementor/services.php:361
+msgid "Service Link Type"
+msgstr ""
+
+#: include/elementor/service-box.php:259 include/elementor/services.php:297
+#: include/elementor/support.php:164
+msgid "Service Title"
+msgstr ""
+
+#: include/elementor/services.php:308
+msgid "Service Title 2"
+msgstr ""
+
+#: include/custom-post-services.php:31 include/custom-post-services.php:33
+#: include/custom-post-services.php:34 include/elementor/services.php:53
+msgid "Services"
+msgstr ""
+
+#: include/elementor/service-box.php:392 include/elementor/services.php:426
+#: include/elementor/support.php:183
+msgid "Services - List"
+msgstr ""
+
+#: include/elementor/service-box.php:53
+msgid "Services Box"
+msgstr ""
+
+#: include/elementor/service-box.php:149 include/elementor/services.php:170
+msgid "Services List"
+msgstr ""
+
+#: include/custom-post-portfolio.php:48 include/custom-post-services.php:48
+msgid "Set featured image"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:122
+msgid "Set how many word you want to displa!"
+msgstr ""
+
+#: page-settings/manager.php:42
+msgid "Settings"
+msgstr ""
+
+#: include/elementor/service-box.php:596 include/elementor/testimonial2.php:328
+msgid "Shape Bg Color"
+msgstr ""
+
+#: include/elementor/service-box.php:586 include/elementor/testimonial2.php:318
+msgid "Shape Bg Style"
+msgstr ""
+
+#: include/elementor/icon-box.php:230
+msgid "Shape Color"
+msgstr ""
+
+#: include/elementor/about.php:613 include/elementor/app-download.php:182
+#: include/elementor/cta.php:181 include/elementor/features-list.php:301
+#: include/elementor/process.php:319 include/elementor/testimonial.php:364
+msgid "Shape On/Off"
+msgstr ""
+
+#: include/elementor/about.php:603 include/elementor/cta.php:174
+#: include/elementor/features-list.php:291 include/elementor/process.php:309
+#: include/elementor/testimonial.php:354
+msgid "Shape Section"
+msgstr ""
+
+#: include/elementor/icon-box.php:220
+msgid "Shape Style"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:114
+msgid "Short Description:"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:455
+#: include/elementor/header-builder-style-2.php:500
+msgid "Shortcode here"
+msgstr ""
+
+#: include/common-functions.php:1566 include/common-functions.php:1670
+#: include/common-functions.php:2449 include/common-functions.php:2485
+#: include/common-functions.php:2499 include/common-functions.php:2578
+#: include/common-functions.php:2614 include/common-functions.php:2629
+#: include/common-functions.php:2644 include/common-functions.php:2659
+#: include/common-functions.php:2693 include/common-functions.php:2707
+#: include/common-functions.php:3201 include/elementor/about.php:144
+#: include/elementor/about.php:615 include/elementor/app-download.php:184
+#: include/elementor/blog-post-new.php:246 include/elementor/blog-post.php:139
+#: include/elementor/blog-post.php:169 include/elementor/button.php:148
+#: include/elementor/cta.php:183 include/elementor/faq.php:137
+#: include/elementor/features-list.php:136
+#: include/elementor/features-list.php:303
+#: include/elementor/header-builder-style-1.php:183
+#: include/elementor/header-builder-style-1.php:194
+#: include/elementor/header-builder-style-1.php:206
+#: include/elementor/header-builder-style-1.php:218
+#: include/elementor/header-builder-style-1.php:230
+#: include/elementor/header-builder-style-2.php:203
+#: include/elementor/header-builder-style-2.php:214
+#: include/elementor/header-builder-style-2.php:226
+#: include/elementor/header-builder-style-2.php:238
+#: include/elementor/header-builder-style-2.php:250
+#: include/elementor/pricing.php:143 include/elementor/pricing.php:259
+#: include/elementor/pricing.php:261 include/elementor/process.php:135
+#: include/elementor/process.php:321
+#: include/elementor/product-elementor.php:246
+#: include/elementor/service-box.php:461 include/elementor/services.php:152
+#: include/elementor/team-details.php:351 include/elementor/team.php:141
+#: include/elementor/testimonial.php:141 include/elementor/testimonial.php:301
+#: include/elementor/testimonial.php:366 include/elementor/testimonial2.php:177
+#: include/traits/tp-query-trait.php:169 include/traits/tp-query-trait.php:211
+#: include/traits/tp-query-trait.php:269 include/traits/tp-query-trait.php:283
+#: include/traits/tp-query-trait.php:297 include/traits/tp-query-trait.php:311
+#: include/traits/tp-style-trait.php:771 include/traits/tp-style-trait.php:907
+#: include/traits/tp-style-trait.php:1039
+msgid "Show"
+msgstr ""
+
+#: include/common-functions.php:1564 include/common-functions.php:3199
+#: include/elementor/button.php:146 include/elementor/service-box.php:459
+#: include/traits/tp-style-trait.php:1037
+msgid "Show Button"
+msgstr ""
+
+#: include/elementor/team-details.php:349
+msgid "Show Profiles"
+msgstr ""
+
+#: include/elementor/team.php:261
+msgid "Show Social Links?"
+msgstr ""
+
+#: include/traits/tp-post-trait.php:37
+msgid "Showing all %d result"
+msgid_plural "Showing all %d results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: include/traits/tp-post-trait.php:34
+msgid "Showing the single result"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:398
+#: include/elementor/header-builder-style-2.php:443
+msgid "Side Content"
+msgstr ""
+
+#: include/elementor/testimonial.php:191
+msgid "Single Star"
+msgstr ""
+
+#: include/elementor/skill.php:47 include/elementor/skill.php:136
+msgid "Skill List"
+msgstr ""
+
+#: include/elementor/skill.php:149
+msgid "Skill Title"
+msgstr ""
+
+#: include/elementor/contact-info.php:150
+#: include/elementor/team-details.php:133
+msgid "Slide Share"
+msgstr ""
+
+#: include/elementor/slider.php:398
+msgid "Slider List"
+msgstr ""
+
+#: include/elementor/contact-info.php:151
+#: include/elementor/team-details.php:134
+msgid "Snapchat"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:560
+#: include/elementor/header-builder-style-2.php:605
+msgid "Social Icon List"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:549
+#: include/elementor/header-builder-style-2.php:594
+msgid "Social Link"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:118
+msgid "Social Links :"
+msgstr ""
+
+#: include/elementor/team-details.php:341
+msgid "Social Profiles"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:21
+msgid "Softec :: About (footer)"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:22
+msgid "Softec About Widget For Footer"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:36
+#: include/widgets/softec-about-info.php:39
+msgid "Softec Image"
+msgstr ""
+
+#: include/elementor/contact-info.php:152
+#: include/elementor/team-details.php:135
+msgid "SoundCloud"
+msgstr ""
+
+#: include/elementor/contact-info.php:315
+msgid "south Africa"
+msgstr ""
+
+#: include/elementor/contact-info.php:153
+#: include/elementor/team-details.php:136
+msgid "Spotify"
+msgstr ""
+
+#: include/elementor/contact-info.php:154
+#: include/elementor/team-details.php:137
+msgid "StackOverflow"
+msgstr ""
+
+#: include/elementor/pricing.php:378
+msgid "Standard Feature"
+msgstr ""
+
+#: include/elementor/process.php:255
+msgid "Step 01"
+msgstr ""
+
+#: include/elementor/process.php:253
+msgid "Step Number"
+msgstr ""
+
+#: include/elementor/about.php:240 include/elementor/advanced-tab.php:149
+#: include/elementor/brand.php:155 include/elementor/choose.php:216
+#: include/elementor/fact.php:161 include/elementor/features-list.php:166
+#: include/elementor/process.php:169 include/elementor/service-box.php:163
+#: include/elementor/services.php:200 include/elementor/slider.php:205
+#: include/elementor/team-details.php:230 include/elementor/team.php:173
+#: include/elementor/testimonial.php:173 include/elementor/testimonial2.php:163
+msgid "Style 1"
+msgstr ""
+
+#: include/elementor/about.php:241 include/elementor/advanced-tab.php:150
+#: include/elementor/choose.php:217 include/elementor/fact.php:162
+#: include/elementor/features-list.php:167 include/elementor/process.php:170
+#: include/elementor/service-box.php:164 include/elementor/services.php:201
+#: include/elementor/slider.php:206 include/elementor/testimonial.php:174
+#: include/elementor/testimonial2.php:164
+msgid "Style 2"
+msgstr ""
+
+#: include/elementor/about.php:242 include/elementor/fact.php:163
+#: include/elementor/services.php:202 include/elementor/slider.php:207
+#: include/elementor/testimonial.php:175
+msgid "Style 3"
+msgstr ""
+
+#: include/elementor/about.php:243 include/elementor/fact.php:164
+#: include/elementor/services.php:203 include/elementor/testimonial.php:176
+msgid "Style 4"
+msgstr ""
+
+#: include/elementor/about.php:244 include/elementor/fact.php:165
+msgid "Style 5"
+msgstr ""
+
+#: include/elementor/about.php:245
+msgid "Style 6"
+msgstr ""
+
+#: include/elementor/about.php:246
+msgid "Style 7"
+msgstr ""
+
+#: include/elementor/about.php:247
+msgid "Style 8"
+msgstr ""
+
+#: include/elementor/about.php:248
+msgid "Style 9"
+msgstr ""
+
+#: include/widgets/tp-blog-post-sidebar.php:81
+msgid "style_1"
+msgstr ""
+
+#: include/common-functions.php:1681 include/elementor/choose.php:307
+#: include/elementor/choose.php:310 include/elementor/slider.php:229
+#: include/traits/tp-style-trait.php:782 include/traits/tp-style-trait.php:918
+msgid "Sub Title"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:148
+msgid "Sub title"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:453
+#: include/elementor/header-builder-style-2.php:498
+msgid "Subscribe Shortcode"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:175
+msgid "Subtitle"
+msgstr ""
+
+#: include/elementor/fact-box.php:166
+msgid "Suffix"
+msgstr ""
+
+#: include/elementor/support.php:49
+msgid "Support"
+msgstr ""
+
+#: include/elementor/support.php:139
+msgid "Support List"
+msgstr ""
+
+#: include/common-functions.php:32 include/common-functions.php:2959
+#: include/common-functions.php:3035 include/elementor/about.php:265
+#: include/elementor/advanced-tab.php:168 include/elementor/choose.php:234
+#: include/elementor/contact-info.php:219 include/elementor/fact.php:182
+#: include/elementor/features-list.php:184
+#: include/elementor/header-builder-style-1.php:483
+#: include/elementor/header-builder-style-2.php:528
+#: include/elementor/pricing.php:171 include/elementor/pricing.php:294
+#: include/elementor/process.php:187 include/elementor/service-box.php:181
+#: include/elementor/services.php:220 include/traits/tp-icon-trait.php:23
+#: include/traits/tp-style-trait.php:168
+msgid "SVG"
+msgstr ""
+
+#: include/common-functions.php:42 include/common-functions.php:2972
+#: include/common-functions.php:3045 include/elementor/about.php:275
+#: include/elementor/advanced-tab.php:182 include/elementor/choose.php:248
+#: include/elementor/contact-info.php:229 include/elementor/fact.php:235
+#: include/elementor/features-list.php:237
+#: include/elementor/header-builder-style-1.php:493
+#: include/elementor/header-builder-style-2.php:538
+#: include/elementor/pricing.php:181 include/elementor/pricing.php:305
+#: include/elementor/process.php:198 include/elementor/service-box.php:195
+#: include/elementor/services.php:234 include/traits/tp-icon-trait.php:54
+msgid "SVG Code Here"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:204
+msgid "SVG Height"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:187
+msgid "SVG Width"
+msgstr ""
+
+#: include/elementor/mission-tab.php:149
+msgid "Tab List"
+msgstr ""
+
+#: include/elementor/mission-tab.php:163
+msgid "Tab Menu"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:245
+msgid "Tab Title"
+msgstr ""
+
+#: include/elementor/header-builder-style-2.php:824
+msgid "Talk to an expert"
+msgstr ""
+
+#: include/custom-post-portfolio.php:86
+msgctxt "Taxonomy General Name"
+msgid "Portfolio Categories"
+msgstr ""
+
+#: include/custom-post-services.php:86
+msgctxt "Taxonomy General Name"
+msgid "Service Categories"
+msgstr ""
+
+#: include/custom-post-portfolio.php:87
+msgctxt "Taxonomy Singular Name"
+msgid "Portfolio Categories"
+msgstr ""
+
+#: include/custom-post-services.php:87
+msgctxt "Taxonomy Singular Name"
+msgid "Service Categories"
+msgstr ""
+
+#: include/elementor/team.php:47
+msgid "Team"
+msgstr ""
+
+#: include/elementor/team-box.php:47
+msgid "Team Box"
+msgstr ""
+
+#: include/elementor/team-box.php:140
+msgid "Team Content"
+msgstr ""
+
+#: include/elementor/team-details.php:49
+msgid "Team Details"
+msgstr ""
+
+#: include/elementor/team-box.php:181
+msgid "Team Social"
+msgstr ""
+
+#: include/elementor/testimonial.php:48
+msgid "Testimonial"
+msgstr ""
+
+#: include/elementor/testimonial2.php:52
+msgid "Testimonial 2"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:612 include/traits/tp-style-trait.php:1166
+#: include/traits/tp-style-trait.php:1222
+msgid "Text Color"
+msgstr ""
+
+#: controls/tpgradient.php:71
+msgctxt "Text Color Control"
+msgid "Gradient"
+msgstr ""
+
+#: controls/tpgradient.php:67
+msgctxt "Text Color Control"
+msgid "Solid"
+msgstr ""
+
+#: include/traits/tp-animation-trait.php:250
+msgid "Text Reveal"
+msgstr ""
+
+#. Description of the plugin
+msgid "Theme_Pure elementor core plugin."
+msgstr ""
+
+#. Author of the plugin
+msgid "Themepure"
+msgstr ""
+
+#: include/elementor/slider.php:256
+msgid ""
+"There are many variations of passages of Lorem Ipsum available but the "
+"majority have suffered alteration."
+msgstr ""
+
+#: include/common-functions.php:388
+#, php-format
+msgid "This input field has support for the following HTML tags: %1$s"
+msgstr ""
+
+#: include/elementor/faq.php:224 include/elementor/faq2.php:198
+msgid "This is accordion item title"
+msgstr ""
+
+#: include/elementor/faq.php:246 include/elementor/faq2.php:220
+msgid "This is accordion item title #1"
+msgstr ""
+
+#: include/elementor/faq.php:249 include/elementor/faq2.php:223
+msgid "This is accordion item title #2"
+msgstr ""
+
+#: include/elementor/faq.php:252 include/elementor/faq2.php:226
+msgid "This is accordion item title #3"
+msgstr ""
+
+#: include/elementor/faq.php:255 include/elementor/faq2.php:229
+msgid "This is accordion item title #4"
+msgstr ""
+
+#: include/elementor/mission-tab.php:174
+msgid "This is title"
+msgstr ""
+
+#: include/elementor/process.php:277
+msgid "This SEO is most reputed firm"
+msgstr ""
+
+#: include/elementor/video-popup.php:177
+msgid "This Title For Video"
+msgstr ""
+
+#: include/elementor/team-details.php:186
+msgid "Thumbnail"
+msgstr ""
+
+#: include/common-functions.php:1695 page-settings/manager.php:50
+#: page-settings/manager.php:52 include/elementor/advanced-tab.php:244
+#: include/elementor/choose.php:320 include/elementor/contact-info.php:285
+#: include/elementor/fact-box.php:177 include/elementor/fact.php:264
+#: include/elementor/features-list.php:246 include/elementor/icon-box.php:162
+#: include/elementor/list.php:169 include/elementor/menu-demo.php:156
+#: include/elementor/mission-tab.php:171
+#: include/elementor/portfolio-info-list.php:157
+#: include/elementor/portfolio-slider.php:186 include/elementor/pricing.php:237
+#: include/elementor/process.php:264 include/elementor/service-box.php:256
+#: include/elementor/service-box.php:426 include/elementor/services.php:294
+#: include/elementor/skill.php:146 include/elementor/slider.php:241
+#: include/elementor/support.php:161 include/elementor/team-details.php:241
+#: include/elementor/team.php:211 include/traits/tp-style-trait.php:797
+#: include/traits/tp-style-trait.php:929
+msgid "Title"
+msgstr ""
+
+#: include/elementor/mission-tab.php:217
+msgid "Title #01"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:172
+msgid "Title 1"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:175
+#: include/elementor/services.php:305
+msgid "Title 2"
+msgstr ""
+
+#: include/elementor/portfolio-info-list.php:178
+msgid "Title 3"
+msgstr ""
+
+#: include/elementor/contact-info.php:288
+#: include/elementor/team-details.php:244
+msgid "Title Here"
+msgstr ""
+
+#: include/common-functions.php:1709 include/elementor/icon-box.php:172
+#: include/elementor/slider.php:419 include/elementor/team.php:524
+#: include/traits/tp-style-trait.php:811 include/traits/tp-style-trait.php:940
+msgid "Title HTML Tag"
+msgstr ""
+
+#: include/elementor/faq.php:154 include/elementor/faq2.php:148
+msgid "Title Label"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:121
+msgid "Title Word Count"
+msgstr ""
+
+#: include/widgets/tp-portfolio-info-widget.php:82
+#: include/widgets/tp-sidebar-form-widget.php:63
+msgid "Title:"
+msgstr ""
+
+#: include/template/single-campaign.php:74
+msgid "to go"
+msgstr ""
+
+#: include/elementor/team-box.php:160
+msgid "Tomaas Hirschi"
+msgstr ""
+
+#: include/elementor/header-builder-style-2.php:345
+msgid "Topbar Menu"
+msgstr ""
+
+#: plugin.php:284
+msgid "TP - Feather Icons"
+msgstr ""
+
+#: plugin.php:349
+msgid "TP - Flaticons"
+msgstr ""
+
+#: plugin.php:419
+msgid "TP - Fontawesome Pro Light"
+msgstr ""
+
+#: plugin.php:57
+msgid "TP Addons"
+msgstr ""
+
+#: biddut-core.php:201 biddut-core.php:224 biddut-core.php:248
+msgid "Tp Core"
+msgstr ""
+
+#: include/elementor/team.php:212
+msgid "TP Member Name"
+msgstr ""
+
+#: include/elementor/team.php:227
+msgid "TP Officer"
+msgstr ""
+
+#: include/widgets/tp-portfolio-info-widget.php:21
+msgid "TP Portfolio Info"
+msgstr ""
+
+#: include/widgets/tp-portfolio-info-widget.php:22
+msgid "TP Portfolio Info Widget by Theme_Pure"
+msgstr ""
+
+#: include/widgets/tp-sidebar-form-widget.php:21
+msgid "TP Sidebar Form"
+msgstr ""
+
+#: include/widgets/tp-sidebar-form-widget.php:22
+msgid "TP Sidebar Form Widget by Theme_Pure"
+msgstr ""
+
+#: include/custom-post-portfolio.php:29
+msgid "tp-portfolios"
+msgstr ""
+
+#: include/custom-post-services.php:29
+msgid "tp-services"
+msgstr ""
+
+#: include/elementor/contact-info.php:155
+#: include/elementor/team-details.php:138
+msgid "TripAdvisor"
+msgstr ""
+
+#: include/elementor/contact-info.php:156
+#: include/elementor/team-details.php:139
+msgid "Tumblr"
+msgstr ""
+
+#: include/elementor/header-builder-style-1.php:568
+#: include/elementor/header-builder-style-2.php:613
+msgid "tw.com"
+msgstr ""
+
+#: include/elementor/contact-info.php:157
+#: include/elementor/team-details.php:140
+msgid "Twitch"
+msgstr ""
+
+#: include/elementor/contact-info.php:158
+#: include/elementor/team-details.php:141 include/elementor/team.php:328
+msgid "Twitter"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:126
+msgid "Twitter Link"
+msgstr ""
+
+#: include/common-functions.php:1685 include/elementor/slider.php:233
+#: include/traits/tp-style-trait.php:786 include/traits/tp-style-trait.php:922
+msgid "Type Before Heading Text"
+msgstr ""
+
+#: include/elementor/team.php:228
+msgid "Type designation here"
+msgstr ""
+
+#: include/common-functions.php:1699 include/elementor/slider.php:245
+#: include/traits/tp-style-trait.php:801 include/traits/tp-style-trait.php:933
+msgid "Type Heading Text"
+msgstr ""
+
+#: include/elementor/video-popup.php:178
+msgid "Type Heading Text Here."
+msgstr ""
+
+#: include/elementor/team.php:241
+msgid "Type link here"
+msgstr ""
+
+#: include/common-functions.php:1752 include/elementor/slider.php:257
+#: include/elementor/slider.php:268 include/traits/tp-style-trait.php:854
+#: include/traits/tp-style-trait.php:980
+msgid "Type section description here"
+msgstr ""
+
+#: include/elementor/advanced-tab.php:246
+msgid "Type Tab Title"
+msgstr ""
+
+#: include/elementor/team.php:213
+msgid "Type title here"
+msgstr ""
+
+#: include/elementor/choose2.php:164
+msgid "Type your content here"
+msgstr ""
+
+#: include/elementor/service-box.php:438
+msgid "Type your number here"
+msgstr ""
+
+#: include/elementor/testimonial.php:227 include/elementor/testimonial2.php:230
+msgid "Type your review content here"
+msgstr ""
+
+#: include/elementor/choose2.php:173
+msgid "Type your text here"
+msgstr ""
+
+#: include/elementor/service-box.php:429
+msgid "Type your title here"
+msgstr ""
+
+#: include/traits/tp-style-trait.php:503
+msgid "Typography"
+msgstr ""
+
+#: include/elementor/about.php:346
+msgid "Understand how your keyword/group is ranking specific cases."
+msgstr ""
+
+#: include/elementor/contact-info.php:318
+msgid "United Kingdom"
+msgstr ""
+
+#: include/elementor/contact-info.php:312
+msgid "united states"
+msgstr ""
+
+#: include/custom-post-portfolio.php:42 include/custom-post-services.php:42
+msgid "Update Item"
+msgstr ""
+
+#: include/custom-post-portfolio.php:95
+msgid "Update Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:95
+msgid "Update Service Category"
+msgstr ""
+
+#: include/elementor/slider.php:218
+msgid "Upload Background Image"
+msgstr ""
+
+#: include/common-functions.php:52 include/common-functions.php:2982
+#: include/common-functions.php:3055 include/elementor/about.php:285
+#: include/elementor/advanced-tab.php:193 include/elementor/choose.php:259
+#: include/elementor/contact-info.php:239 include/elementor/fact.php:218
+#: include/elementor/features-list.php:220
+#: include/elementor/header-builder-style-1.php:503
+#: include/elementor/header-builder-style-2.php:548
+#: include/elementor/pricing.php:191 include/elementor/pricing.php:315
+#: include/elementor/process.php:208 include/elementor/service-box.php:206
+#: include/elementor/services.php:245 include/elementor/support.php:151
+#: include/traits/tp-icon-trait.php:35
+msgid "Upload Icon Image"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:161
+#: include/elementor/service-box.php:363 include/elementor/services.php:412
+#: include/elementor/team-details.php:194
+msgid "Upload Image"
+msgstr ""
+
+#: include/custom-post-portfolio.php:52 include/custom-post-services.php:52
+msgid "Uploaded to this item"
+msgstr ""
+
+#: include/elementor/app-download.php:145 include/elementor/support.php:172
+#: include/elementor/team-details.php:267
+#: include/elementor/team-details.php:281
+msgid "URL"
+msgstr ""
+
+#: include/custom-post-portfolio.php:50 include/custom-post-services.php:50
+msgid "Use as featured image"
+msgstr ""
+
+#: include/elementor/cta.php:152 include/elementor/video-popup.php:168
+msgid "Video"
+msgstr ""
+
+#: include/elementor/video-popup.php:46
+msgid "Video Popup"
+msgstr ""
+
+#: include/elementor/slider.php:264
+msgid "Video Text"
+msgstr ""
+
+#: include/elementor/video-popup.php:176
+msgid "Video Title"
+msgstr ""
+
+#: include/elementor/mission-tab.php:202 include/elementor/slider.php:277
+#: include/elementor/video-popup.php:189
+msgid "Video URL"
+msgstr ""
+
+#: include/elementor/slider.php:281
+msgid "Video url here here"
+msgstr ""
+
+#: include/custom-post-footer.php:47 include/custom-post-header.php:29
+#, php-format
+msgid "View %s"
+msgstr ""
+
+#: include/custom-post-portfolio.php:43 include/custom-post-services.php:43
+msgid "View Item"
+msgstr ""
+
+#: include/custom-post-portfolio.php:96
+msgid "View Portfolio Category"
+msgstr ""
+
+#: include/custom-post-services.php:96
+msgid "View Service Category"
+msgstr ""
+
+#: include/elementor/contact-info.php:159
+#: include/elementor/team-details.php:142 include/elementor/team.php:408
+msgid "Vimeo"
+msgstr ""
+
+#: include/elementor/contact-info.php:160
+#: include/elementor/team-details.php:143
+msgid "VK"
+msgstr ""
+
+#: include/elementor/slider.php:267
+msgid "Watch Our Showcase"
+msgstr ""
+
+#: include/elementor/video-popup.php:193
+msgid ""
+"We recommended to put video url form video website such as 'youtube', "
+"'vimeo'."
+msgstr ""
+
+#: include/elementor/contact-info.php:161 include/elementor/fact.php:285
+#: include/elementor/team-details.php:144
+msgid "Website"
+msgstr ""
+
+#: include/elementor/team.php:275
+msgid "Website Address"
+msgstr ""
+
+#: include/elementor/portfolio-slider.php:264
+#: include/elementor/service-box.php:400 include/elementor/services.php:434
+#: include/elementor/support.php:191
+msgid "Website Development"
+msgstr ""
+
+#: include/elementor/contact-info.php:162
+#: include/elementor/team-details.php:145
+msgid "WhatsApp"
+msgstr ""
+
+#: include/elementor/image-hover.php:172
+msgid "Width"
+msgstr ""
+
+#: include/traits/tp-post-trait.php:42
+#, php-format
+msgctxt "with first and last result"
+msgid "Showing %1$d&ndash;%2$d of %3$d result"
+msgid_plural "Showing %1$d&ndash;%2$d of %3$d results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: include/elementor/service-box.php:270 include/elementor/services.php:322
+msgid "With this, you get everything you need for a fast website"
+msgstr ""
+
+#: include/elementor/contact-info.php:163
+#: include/elementor/team-details.php:146
+msgid "WordPress"
+msgstr ""
+
+#: include/elementor/contact-info.php:164
+#: include/elementor/team-details.php:147
+msgid "Xing"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:140
+msgid "Y-m-d"
+msgstr ""
+
+#: include/elementor/contact-info.php:165
+#: include/elementor/team-details.php:148
+msgid "Yelp"
+msgstr ""
+
+#: include/common-functions.php:2192 include/common-functions.php:2352
+#: include/common-functions.php:2513 include/common-functions.php:2527
+#: include/common-functions.php:2555 include/common-functions.php:2721
+#: include/common-functions.php:2735 include/common-functions.php:2763
+#: include/traits-builder.php:26 include/traits-builder.php:113
+#: include/elementor/about.php:221 include/elementor/about.php:359
+#: include/elementor/advanced-tab.php:270 include/elementor/list.php:181
+#: include/elementor/portfolio-slider.php:196
+#: include/elementor/service-box.php:283 include/elementor/services.php:181
+#: include/elementor/services.php:335 include/elementor/slider.php:294
+#: include/elementor/slider.php:322 include/elementor/slider.php:466
+#: include/elementor/team.php:263 include/traits/tp-animation-trait.php:44
+#: include/traits/tp-animation-trait.php:140
+#: include/traits/tp-animation-trait.php:236
+#: include/traits/tp-query-trait.php:111
+msgid "Yes"
+msgstr ""
+
+#: include/common-functions.php:3120
+msgid "Your Description Here"
+msgstr ""
+
+#: include/traits/tp-query-trait.php:199
+msgid "Your Text"
+msgstr ""
+
+#: include/common-functions.php:3109
+msgid "Your title here"
+msgstr ""
+
+#: include/elementor/contact-info.php:166
+#: include/elementor/team-details.php:149
+msgid "YouTube"
+msgstr ""
+
+#: include/elementor/team.php:369
+msgid "Youtube"
+msgstr ""
+
+#: include/widgets/softec-about-info.php:138
+msgid "Youtube Link"
+msgstr ""
